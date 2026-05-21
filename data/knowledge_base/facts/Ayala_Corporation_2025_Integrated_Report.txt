@@ -1,0 +1,172 @@
+### Consolidated Fact Set: Ayala Corporation 2025 Integrated Report
+
+---
+
+### Key Metrics and Financial Performance
+#### Consolidated Financial Highlights
+- **Core Net Income**: ₱48.3 billion, up 7% year-on-year.
+- **Reported Net Income**: ₱61.4 billion, up 46% year-on-year.
+- **Core Equity Earnings**: ₱61.7 billion, up 6% year-on-year.
+- **Return on Common Equity**: 13.6%.
+- **Market Capitalization**: ₱290.2 billion as of December 31, 2025.
+- **Consolidated Cash**: ₱67.3 billion by end-2025.
+- **Loan-to-Value Ratio**: 11.5%, improved from 13.9% in 2024.
+- **Consolidated Net Debt-to-Equity Ratio**: 0.79x, down from 0.81x in 2024.
+- **Parent Net Debt-to-Equity Ratio**: 0.76x, down from 1.06x in 2024.
+- **Parent Net Debt**: ₱136.3 billion, reduced by 18% from ₱167.1 billion.
+- **Capital Expenditures (CAPEX)**: ₱181 billion in 2025.
+
+#### Sector-Specific Financial Highlights
+- **Ayala Land**:
+  - Core Net Income: ₱30.6 billion, up 8%.
+  - Reported Net Income: ₱39.1 billion, up 39%.
+  - Residential Reservation Sales: ₱125.2 billion.
+  - Land Bank: Over 9,000 hectares.
+  - Property Launches: ₱60.4 billion, down 40%.
+  - AREIT Assets Under Management (AUM): ₱139.3 billion; planned increase to ₱159 billion.
+- **Bank of the Philippine Islands (BPI)**:
+  - Net Income: ₱66.6 billion, up 7%.
+  - Revenues: ₱195.3 billion, up 15%.
+  - Loan Portfolio: ₱2.6 trillion, up 15%.
+  - Non-Performing Loan (NPL) Ratio: 2.18%.
+  - NPL Cover: 94.92%.
+- **Globe Telecom**:
+  - Core Net Income: ₱20.9 billion, down 3%.
+  - Gross Service Revenues: ₱165.1 billion, an all-time high.
+  - EBITDA: ₱87.6 billion, up 1%.
+  - CAPEX: ₱46.2 billion, down 18%.
+  - Mobile Customers: 67.9 million.
+- **ACEN (Energy)**:
+  - Core Net Income: ₱6.3 billion, up 4%.
+  - Renewable Energy Capacity: 7 GW (4.3 GW operational, 2.7 GW under construction).
+  - Renewable Energy Output: 7,009 GWh, up 24%.
+- **AC Health**:
+  - Net Income: ₱34 million, a turnaround from a ₱607 million loss in 2024.
+  - Lives Served: 5.8 million.
+  - Consolidated EBITDA: ₱1.5 billion, up 2.5x.
+- **IMI (Industrial)**:
+  - Core EBITDA: $65.6 million, up 42%.
+  - Core Net Income: $20.3 million.
+  - Net Debt: Reduced from $198 million to $119 million.
+
+---
+
+### Strategic Initiatives and Investments
+#### Capital Recycling and Divestments
+- Exited non-core businesses:
+  - AC Logistics’ waste management and last-mile delivery.
+  - ACMobility’s Volkswagen and Maxus dealerships.
+  - AC Health’s KonsultaMD platform.
+- Sold a 50% stake in AM 50 (formerly AC Ventures) to Mitsubishi Corporation for approximately ₱19 billion.
+
+#### Strategic Investments
+- Increased stake in Mynt (GCash) to 17.1%.
+- Partnered with Temasek-backed ABC Impact for a 16% minority stake in AC Health.
+- Joint ventures with CP Axtra (Makro) and Al Seer Group (Spinneys) for retail expansion.
+
+#### Forward Guidance
+- **Ayala Land**: Launch ₱30 billion worth of new projects in 2026; expand leasing footprint by over 200,000 sqm of GLA.
+- **BPI**: Sustain earnings momentum and expand non-institutional loans.
+- **Globe**: Achieve low- to mid-single-digit service revenue growth; maintain EBITDA margin at ~50%.
+- **ACEN**: Commission ~600 MW of new renewable energy capacity in 2026; target 8,000 GWh of attributable renewable energy generation.
+- **AC Health**: Sustain revenue growth of 20%-30% and EBITDA growth of 30%-40% in 2026.
+
+---
+
+### Sustainability and ESG
+#### Renewable Energy and Emissions
+- Renewable energy share in total energy consumption: 60%.
+- Renewable energy share in purchased electricity: 76%, up from 35% in 2021.
+- Scope 1 and Scope 2 GHG emissions reduced by 58% compared to the 2021 baseline.
+- Scope 3 emissions accounted for 98.4% of total emissions.
+- Net-zero GHG emissions target by 2050.
+
+#### Waste and Water Management
+- Waste diverted from disposal: 43%.
+- Total water withdrawal: 20,203 megaliters.
+- Total water discharge: 18,867 megaliters.
+
+#### Biodiversity and Ecosystem Impacts
+- High Conservation Value Assessments (HCVA) integrated into Ayala Land’s planning.
+- ACEN implemented biodiversity risk assessments and tree replacement practices.
+
+---
+
+### Risks and Challenges
+#### Macroeconomic Risks
+- Philippine GDP growth slowed to 4.4% in 2025.
+- Inflationary pressures and potential stagflation risks due to geopolitical tensions.
+
+#### Climate and Transition Risks
+- Stricter waste and recycling regulations.
+- Carbon pricing legislation and climate-related litigation risks.
+- Physical risks such as flooding, drought, and typhoons.
+
+#### Operational and Market Risks
+- Impairments in ACEN’s Vietnam wind projects.
+- Slower property launches in real estate.
+- Higher provisions in BPI’s loan portfolio.
+
+---
+
+### Governance and Compliance
+#### Corporate Governance
+- Recognized among the Top 50 ASEAN Publicly Listed Companies.
+- Five Golden Arrows in the ASEAN Corporate Governance Scorecard.
+- 100% attendance at Board meetings.
+
+#### Committees
+- Audit Committee: Reviewed and approved financial statements; recommended SGV & Co. as external auditors.
+- Sustainability Committee: Oversaw progress on Ayala’s Climate Ambition and net-zero roadmap.
+
+#### Employee Development
+- 3.14 million employee training hours in 2025.
+- Employee engagement score: 93%.
+
+---
+
+### Sector and Subsidiary Highlights
+#### Banking (BPI)
+- Fee Income: ₱39 billion, up 9%.
+- Total Deposits: ₱2.8 trillion, up 9%.
+- Net Interest Margin (NIM): 4.59%, up 28 basis points.
+
+#### Telecommunications (Globe)
+- Mobile Data Revenues: ₱101.2 billion, up 4%.
+- Home Broadband Revenues: ₱24 billion, up 1%.
+- Corporate Data Revenues: ₱20.7 billion, up 1%.
+
+#### Real Estate (Ayala Land)
+- Leasing and Hospitality Revenues: ₱48.7 billion, up 7%.
+- Office Leasing Revenues: ₱12.2 billion, up 5%.
+- Hotels and Resorts Revenues: ₱10.6 billion, up 9%.
+
+#### Energy (ACEN)
+- Renewable electricity sold: 6.17 million MWh.
+- Renewable energy use across the group: 60%.
+
+#### Healthcare (AC Health)
+- Provider Group: 310+ clinics, 1,036 registered beds.
+- Pharma Group: 788 Generika stores, 125 St. Joseph Drug stores.
+
+#### Industrial (IMI)
+- Manufacturing sites consolidated to 11 across five countries.
+
+---
+
+### Dividend Policy and Payments
+- Semi-annual dividends of ₱4.605 per common share, a 10% increase from 2024.
+- Quarterly dividends for Preferred A and B shares:
+  - Preferred A: 6.3587% per annum.
+  - Preferred B, Series 4: 6.2903% per annum.
+
+---
+
+### Forward-Looking Initiatives
+- Automate Privacy Impact Assessments (PIAs) by 2026.
+- Pursue ISO 28000:2022 certification for security management systems by 2026.
+- Expand renewable energy capacity and electric mobility solutions.
+
+--- 
+
+This consolidated fact set provides a comprehensive, deduplicated summary of Ayala Corporation's 2025 Integrated Report, grouped by topic for clarity.

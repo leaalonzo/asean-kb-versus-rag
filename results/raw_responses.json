@@ -1,0 +1,922 @@
+[
+  {
+    "id": 1,
+    "category": "macro",
+    "question": "What are the key risks to Philippine GDP growth through 2025?",
+    "rag": {
+      "answer": "The key risks to Philippine GDP growth through 2025, based on the provided excerpts, include:\n\n1. **Natural Disasters and Climate Change**: The Philippines is highly vulnerable to natural disasters, which have already impacted economic activity. For instance, in 2025, typhoons caused \"widespread cancellations of school, work, and travel activities,\" dampening consumption spending in the latter half of the year (Source [5]). The increasing social and economic costs of global climate change further underscore this risk (Source [2]).\n\n2. **Corruption and Governance Issues**: Probes into anomalous flood-control projects and stricter validation measures for public works spending have weakened consumer and business sentiment. These governance issues also slowed government spending, particularly public construction, which contracted by 17.9% in 2025 (Source [5]). Such issues could continue to weigh on economic activity.\n\n3. **Global Trade-Related Headwinds**: Slower global growth and trade uncertainties pose risks to exports. Although goods exports grew strongly in 2025, services exports growth slowed significantly, and tourism-related exports contracted by 4.6% (Source [5]). A weak economic recovery in major trading partners, such as China, could further dampen export performance (Source [4]).\n\n4. **Tighter Financial Conditions**: While the Bangko Sentral ng Pilipinas (BSP) has been easing monetary policy since 2024, tighter global financial conditions and higher funding costs could still pose risks to growth. For example, in 2023, higher interest rates slowed corporate loan growth (Source [1]).\n\n5. **Domestic Demand Constraints**: Although household consumption remains the primary driver of growth, its growth slowed significantly in the latter half of 2025, from 5.3% in the first half to 3.9% in the second half (Source [5]). This deceleration, coupled with potential inflationary pressures from local supply shocks (Source [1]), could constrain domestic demand further.\n\n6. **Geopolitical Tensions**: Heightened geopolitical tensions, particularly between China and the United States, could create uncertainties that impact trade, investment, and overall economic stability (Source [2]).\n\n7. **Economic Scarring from the Pandemic**: Long-term growth potential may be hindered by the lingering effects of the pandemic, such as learning losses from school closures, which could impact productivity and growth (Source [4]).\n\nThese risks collectively highlight the challenges the Philippines faces in sustaining robust GDP growth through 2025.",
+      "latency_s": 14.1,
+      "prompt_tokens": 5245,
+      "completion_tokens": 518,
+      "total_tokens": 5763,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.3073461055755615
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.32508260011672974
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.33106064796447754
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.34104782342910767
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.3514363169670105
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The key risks to Philippine GDP growth through 2025, based on the knowledge base, include:\n\n1. **Slower-than-Expected Recovery in China**:\n   - A weaker recovery in China, a key trading partner, could reduce ASEAN+3 growth by **1.7 percentage points**, which would negatively impact the Philippines' export-oriented sectors, such as semiconductors and manufacturing.\n\n2. **Global Trade Uncertainties**:\n   - Geopolitical tensions, particularly the U.S.-China rivalry, and disruptions in global trade could weigh on the Philippines' export performance. While semiconductor exports grew by **23.4%** in 2025, these gains remain vulnerable to supply chain disruptions and geopolitical risks.\n\n3. **Weather-Related Disruptions**:\n   - The Philippines is highly vulnerable to climate-related risks, including typhoons, flooding, and El Niño-induced droughts. These events could disrupt agricultural output, infrastructure, and overall economic activity, dampening GDP growth.\n\n4. **Subdued Private Sector Investment**:\n   - Slower private sector investment, particularly in real estate and industrials, has already been a drag on growth. This trend could persist if affordability pressures and high vacancy rates in the office segment remain unresolved.\n\n5. **Fiscal Consolidation**:\n   - The government's fiscal consolidation efforts, aimed at reducing the fiscal deficit to **-5.1% of GDP** in 2025, could limit public spending on infrastructure and social programs. This could weigh on growth in infrastructure-related sectors and overall economic activity.\n\n6. **Higher Inflation Risks**:\n   - While inflation is projected to moderate to **1.7% in 2025**, upside risks remain, including higher transport charges, electricity rates, and domestic food prices. Any resurgence in inflation could erode household purchasing power and dampen consumer spending, which accounts for over **60% of GDP**.\n\n7. **External Sector Vulnerabilities**:\n   - Rising global crude oil prices, driven by OPEC+ production cuts and geopolitical tensions, could exacerbate trade imbalances and inflationary pressures, further straining the current account deficit, which is forecast to narrow to **-2.2% of GDP** in 2025.\n\n8. **Geopolitical Tensions**:\n   - Heightened geopolitical risks, including regional disputes and U.S.-China tensions, could disrupt trade and investment flows, negatively impacting the Philippines' economic growth.\n\nIn summary, the Philippine economy faces risks from external headwinds (e.g., global trade uncertainties, slower Chinese growth), domestic challenges (e.g., fiscal consolidation, subdued private investment), and climate-related disruptions. These factors could constrain GDP growth, which is already projected to slow to **4.4% in 2025**, the slowest pace in 14 years.",
+      "latency_s": 9.38,
+      "prompt_tokens": 14289,
+      "completion_tokens": 570,
+      "total_tokens": 14859
+    }
+  },
+  {
+    "id": 2,
+    "category": "macro",
+    "question": "How has BSP monetary policy diverged from Fed policy and what are the implications for Philippine equities?",
+    "rag": {
+      "answer": "The provided excerpts do not contain specific information about U.S. Federal Reserve (Fed) monetary policy, making it impossible to directly compare the Bangko Sentral ng Pilipinas (BSP) monetary policy with that of the Fed. However, I can analyze the BSP's monetary policy trajectory and its implications for Philippine equities.\n\n### BSP Monetary Policy Overview:\n1. **Tightening Phase (2023-2024)**:\n   - The BSP maintained a restrictive monetary policy stance through 2023 and most of 2024, with the overnight reverse repurchase (RRP) rate held at 6.50% until December 2024 ([1], [4], [5]).\n   - This was aimed at addressing elevated inflation, which was projected to breach the target range temporarily in 2024 due to supply-side pressures like El Niño and global oil price increases ([1], [5]).\n\n2. **Easing Phase (Late 2024)**:\n   - In December 2024, the BSP began easing monetary policy, reducing the RRP rate by 25 basis points to 5.75% ([2]).\n   - This shift was supported by moderating inflation, which was projected to remain within the target range for 2025 and 2026 ([2]).\n\n### Implications for Philippine Equities:\n1. **Interest Rate Sensitivity**:\n   - The BSP's earlier tightening phase likely increased borrowing costs, which could have dampened corporate earnings growth, particularly for sectors reliant on credit (e.g., real estate, consumer discretionary).\n   - The December 2024 rate cut signals a shift to a more accommodative stance, which could lower financing costs and support equity valuations, especially for interest-rate-sensitive sectors.\n\n2. **Inflation and Consumer Spending**:\n   - Elevated inflation in 2023-2024 may have constrained household consumption, which accounts for a significant portion (72.6%) of Philippine GDP ([3]). This could have weighed on consumer-focused equities.\n   - As inflation moderates and household consumption improves, equities in consumer staples and discretionary sectors may benefit.\n\n3. **Growth Outlook**:\n   - The BSP's easing policy aligns with expectations of subdued but improving GDP growth in 2025 and 2026 ([2], [3]). This could support investor sentiment and equity market performance, particularly in sectors tied to domestic demand and exports.\n\n4. **Foreign Investment Flows**:\n   - Divergence from Fed policy (if the Fed maintains a tighter stance) could lead to peso depreciation, potentially deterring foreign investors from Philippine equities due to currency risk. However, a weaker peso could benefit export-oriented companies.\n\n### Conclusion:\nWhile the lack of Fed policy details limits a direct comparison, the BSP's monetary policy transition from tightening to easing suggests improving conditions for Philippine equities. Lower interest rates and moderating inflation are likely to support domestic demand and corporate earnings, benefiting sectors such as consumer goods, real estate, and exports. However, potential currency depreciation and global economic uncertainties warrant close monitoring.",
+      "latency_s": 10.45,
+      "prompt_tokens": 4239,
+      "completion_tokens": 611,
+      "total_tokens": 4850,
+      "sources": [
+        {
+          "source": "bsp",
+          "doc_type": "monetary_policy",
+          "distance": 0.3714262843132019
+        },
+        {
+          "source": "bsp",
+          "doc_type": "monetary_policy",
+          "distance": 0.37496787309646606
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.3889576196670532
+        },
+        {
+          "source": "bsp",
+          "doc_type": "monetary_policy",
+          "distance": 0.3908045291900635
+        },
+        {
+          "source": "bsp",
+          "doc_type": "monetary_policy",
+          "distance": 0.4079883098602295
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The Bangko Sentral ng Pilipinas (BSP) has diverged significantly from the U.S. Federal Reserve's monetary policy stance in 2024-2025. While the Fed has maintained a relatively restrictive stance, the BSP has shifted to an accommodative monetary policy, prioritizing domestic economic conditions over external factors. This divergence has important implications for Philippine equities.\n\n### BSP vs. Fed Policy Divergence\n1. **BSP's Accommodative Stance**:\n   - The BSP initiated its easing cycle in December 2024, cutting the reverse repurchase (RRP) rate by **25 basis points to 5.75%**. By 2025, cumulative rate cuts totaled **125 basis points**, bringing the RRP rate to **4.5%**.\n   - The BSP also reduced reserve requirement ratios (RRR) in March 2025, enhancing liquidity in the banking system:\n     - Universal/Commercial Banks: -200 bps.\n     - Digital Banks: -150 bps.\n     - Thrift Banks: -100 bps.\n   - These measures were driven by a sharp decline in inflation to **1.7% in 2025**, the lowest in nine years, and the need to support economic growth, which slowed to **4.4% in 2025**.\n\n2. **Fed's Restrictive Stance**:\n   - The U.S. Federal Reserve has maintained a relatively hawkish stance, keeping rates elevated to combat inflationary pressures. This divergence reflects the Fed's focus on anchoring inflation expectations in the U.S., where inflation remains above target.\n\n### Implications for Philippine Equities\n1. **Currency Risk**:\n   - The divergence in monetary policy could exert depreciation pressure on the Philippine peso, particularly if the Fed maintains higher interest rates. While the peso averaged **PHP 55.60/USD** in 2025, further rate cuts by the BSP could weaken the currency, potentially impacting foreign investor sentiment.\n   - Export-oriented sectors, such as semiconductors and electronics, may benefit from a weaker peso, as it enhances price competitiveness. However, companies with significant foreign-denominated debt or import dependencies could face higher costs.\n\n2. **Interest Rate-Sensitive Sectors**:\n   - The BSP's accommodative stance is favorable for interest rate-sensitive sectors such as banking, real estate, and consumer finance:\n     - **Banking**: Lower rates are expected to stimulate loan growth, particularly in consumer and SME segments. For example, BDO Unibank's gross customer loans grew by **13% YoY** in 2025, driven by consumer loans (+18%) and corporate loans (+11%). However, net interest margins (NIMs) could compress as lending rates adjust downward faster than funding costs.\n     - **Real Estate**: Lower borrowing costs improve affordability for residential buyers and reduce financing expenses for developers. Ayala Land, for instance, reported **₱125.2 billion in residential reservation sales in 2025**, a trend likely to continue as rates decline further.\n\n3. **Valuation Multiples**:\n   - Lower interest rates reduce the discount rate applied to future cash flows, supporting higher equity valuations. Growth-oriented sectors such as technology, renewable energy, and infrastructure are likely to benefit the most.\n   - Dividend-yielding stocks, such as REITs, may also attract greater interest as fixed-income yields decline, enhancing their relative appeal.\n\n4. **Capital Flows and Foreign Investment**:\n   - The divergence in policy could lead to capital outflows from Philippine equities as investors seek higher yields in U.S. assets. However, the BSP's measures to stabilize the peso and maintain robust gross international reserves (USD 104 billion, covering **7.8 months of imports**) provide a buffer against external shocks.\n\n5. **Domestic Demand and Consumption**:\n   - Easing monetary policy supports domestic demand by reducing borrowing costs for households and businesses. This is particularly beneficial for consumer-focused sectors, such as retail and consumer discretionary, which account for over **60% of GDP**. SM Prime Holdings, for instance, reported **1.4 billion mall foot traffic in 2025**, reflecting strong consumer activity.\n\n### Conclusion\nThe BSP's divergence from the Fed's policy reflects its focus on supporting domestic growth and maintaining price stability. For Philippine equities, this creates a favorable environment for interest rate-sensitive sectors, while also supporting higher valuations. However, investors should remain vigilant about currency risks and potential capital outflows, particularly if the Fed sustains its hawkish stance. Careful monitoring of macroeconomic conditions and sectoral dynamics will be essential for navigating this policy divergence.",
+      "latency_s": 17.98,
+      "prompt_tokens": 14294,
+      "completion_tokens": 946,
+      "total_tokens": 15240
+    }
+  },
+  {
+    "id": 3,
+    "category": "macro",
+    "question": "What ASEAN-level factors should an equity analyst monitor as leading indicators for Philippine market risk?",
+    "rag": {
+      "answer": "Based on the provided excerpts, an equity analyst monitoring the Philippine market should focus on the following ASEAN-level factors as leading indicators for market risk:\n\n### 1. **Monetary Policy and Interest Rate Trends**\n   - **US Federal Reserve Policy**: The aggressive monetary tightening by the US Federal Reserve (450 basis points increase by February 2023) has caused significant capital outflows and currency depreciation across ASEAN+3, including the Philippines ([1], [4]). Future rate hikes or easing could impact risk sentiment and portfolio flows into the region.\n   - **Regional Monetary Policy**: Slower tightening or pauses in monetary policy by ASEAN+3 central banks have eased financial conditions ([3]). Monitoring regional central bank actions, particularly in Indonesia, Malaysia, and Thailand, can provide insights into liquidity and capital flow trends.\n\n### 2. **Portfolio Investment Flows**\n   - The Philippines recorded net nonresident purchases in local equity and bond markets in late 2022 ([1]). However, the region experienced significant portfolio outflows earlier in the year due to global risk aversion. Tracking nonresident portfolio flows is critical for assessing market sentiment and liquidity risks.\n\n### 3. **Exchange Rate Movements**\n   - The Philippine peso, along with other ASEAN-5 currencies, faced depreciation pressures in 2022 due to US dollar strength but rebounded in Q4 2022 ([1]). Exchange rate volatility can affect foreign investor confidence and the cost of imports, impacting corporate earnings and inflation.\n\n### 4. **Banking Sector Health**\n   - **Nonperforming Loan (NPL) Ratios**: The Philippines has maintained relatively low reported NPL ratios, but hidden NPLs (up to 7.5 percentage points for households) could emerge as a risk due to lagged effects of rate hikes and pandemic-era forbearance measures ([4]).\n   - **Capital Adequacy**: Philippine banks have built capital buffers above regulatory minima ([2], [3]), which mitigates systemic risks. However, monitoring any deterioration in asset quality is essential.\n\n### 5. **Credit Growth**\n   - Credit growth in the Philippines has been robust but could slow due to high interest rates and tighter financial conditions ([2], [4]). A slowdown in credit growth could signal weakening domestic demand and corporate investment.\n\n### 6. **Geopolitical Risks**\n   - Rising geopolitical tensions, such as the US-China rivalry and the Ukraine crisis, pose risks to ASEAN+3 economies by disrupting trade, supply chains, and investment flows ([5]). The Philippines, with its deep trade and investment linkages, is exposed to these risks.\n\n### 7. **Commodity Prices and Inflation**\n   - Supply-driven factors, such as international commodity price fluctuations, have been significant drivers of inflation in the Philippines ([3]). Persistent inflationary pressures could lead to further monetary tightening, impacting equity valuations and consumer demand.\n\n### 8. **Foreign Direct Investment (FDI) Trends**\n   - While ASEAN+3 continued to receive FDI in 2023, the pace has slowed ([2]). FDI inflows are crucial for long-term growth and market confidence in the Philippines.\n\n### 9. **Regional Equity and Bond Market Performance**\n   - The Philippines is part of the ASEAN-5, whose equity and bond markets have shown sensitivity to global financial conditions ([1], [2]). Monitoring regional market indices and bond yields can provide early signals of shifts in investor sentiment.\n\n### Conclusion:\nTo assess Philippine market risks, an equity analyst should closely monitor regional monetary policy, portfolio flows, exchange rates, banking sector health, credit growth, geopolitical developments, inflation dynamics, FDI trends, and regional market performance. These factors collectively influence investor confidence, liquidity, and economic stability in the Philippines.",
+      "latency_s": 7.7,
+      "prompt_tokens": 5200,
+      "completion_tokens": 761,
+      "total_tokens": 5961,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4029533863067627
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.40408408641815186
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.42822885513305664
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4292724132537842
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.43251746892929077
+        }
+      ]
+    },
+    "kb": {
+      "answer": "An equity analyst covering the Philippine market should monitor the following ASEAN-level factors as leading indicators for market risk, based on the knowledge base:\n\n### 1. **Regional GDP Growth Trends**\n   - **Why It Matters**: ASEAN GDP growth is forecasted at **4.5% in 2025**, down from **5.2% in 2024**, with domestic demand contributing approximately **60%** to regional growth. Slower regional growth, particularly in key trading partners like Indonesia, Malaysia, and Thailand, could dampen demand for Philippine exports and reduce investor confidence in the region.\n   - **Implications for Philippine Equities**: Export-oriented sectors, such as semiconductors and electronics, are particularly sensitive to regional growth trends. For example, the **23.4% growth in Philippine semiconductor exports in 2025** could be at risk if ASEAN demand weakens.\n\n---\n\n### 2. **China's Economic Performance**\n   - **Why It Matters**: Slower-than-expected growth in China, a major trading partner for ASEAN, could reduce ASEAN+3 growth by **1.7 percentage points**. This would have a cascading effect on trade, investment flows, and commodity prices across the region.\n   - **Implications for Philippine Equities**: Sectors reliant on exports to China or indirectly affected by China's demand for ASEAN goods (e.g., electronics, manufacturing) could face headwinds. Additionally, slower Chinese growth could weaken regional investor sentiment, impacting equity valuations.\n\n---\n\n### 3. **Geopolitical Tensions**\n   - **Why It Matters**: Heightened U.S.-China rivalry and regional disputes (e.g., South China Sea tensions) could disrupt trade and investment flows across ASEAN. Geopolitical risks also pose supply chain challenges, particularly for industries like semiconductors and electronics.\n   - **Implications for Philippine Equities**: Export-driven sectors, such as semiconductors, which saw **23.4% growth in 2025**, are vulnerable to supply chain disruptions. Additionally, heightened geopolitical risks could lead to capital outflows, pressuring the Philippine peso and equity markets.\n\n---\n\n### 4. **Commodity Price Volatility**\n   - **Why It Matters**: ASEAN economies are sensitive to commodity price fluctuations, particularly in energy and agriculture. Stabilizing commodity prices contributed to regional inflation easing to **3.7% in 2025**, but potential shocks (e.g., OPEC+ production cuts, El Niño) could reverse this trend.\n   - **Implications for Philippine Equities**: Rising energy and food prices could increase input costs for consumer goods and industrial companies, compressing margins. For instance, higher electricity rates could impact utilities and energy-intensive sectors, while food inflation could weigh on consumer staples.\n\n---\n\n### 5. **Tourism Recovery**\n   - **Why It Matters**: ASEAN-origin tourist arrivals exceeded pre-pandemic levels in 2025, benefiting economies like the Philippines, which relies on tourism as a key growth driver.\n   - **Implications for Philippine Equities**: The recovery in tourism supports sectors like hospitality, transportation, and consumer discretionary. For example, SM Prime Holdings' hotels and convention centers reported a **9% revenue increase in 2025**, driven by higher event bookings and tourist arrivals.\n\n---\n\n### 6. **Labor Market and Wage Trends**\n   - **Why It Matters**: Unemployment rates across ASEAN fell below pre-pandemic levels in 2025, with nominal wages rising. However, aging populations in key economies pose long-term challenges.\n   - **Implications for Philippine Equities**: Rising wages across ASEAN support consumer spending, benefiting retail and consumer goods sectors in the Philippines. However, labor-intensive industries, such as manufacturing and retail, could face margin compression due to higher labor costs.\n\n---\n\n### 7. **Monetary Policy Divergence**\n   - **Why It Matters**: ASEAN central banks, including the Bangko Sentral ng Pilipinas (BSP), have shifted to accommodative monetary policies, while the U.S. Federal Reserve maintains a relatively hawkish stance. This divergence could lead to capital outflows from ASEAN markets, including the Philippines, and introduce exchange rate volatility.\n   - **Implications for Philippine Equities**: A weaker peso (average **PHP 55.60/USD** in 2025) could increase currency risk for foreign investors and companies with foreign-denominated debt. Sectors reliant on imported inputs, such as manufacturing, could also face cost pressures.\n\n---\n\n### 8. **Trade and Investment Flows**\n   - **Why It Matters**: Goods exports in ASEAN recovered modestly in 2025, driven by semiconductor demand and services exports (e.g., tourism). However, geopolitical risks and supply chain disruptions could temper this recovery.\n   - **Implications for Philippine Equities**: Export-driven sectors, particularly semiconductors and electronics, are poised for strong performance but remain vulnerable to trade disruptions. Additionally, FDI inflows into ASEAN, particularly in infrastructure and manufacturing, could influence capital formation and equity market sentiment in the Philippines.\n\n---\n\n### 9. **Climate-Related Risks**\n   - **Why It Matters**: The Philippines and ASEAN are highly vulnerable to climate-related disruptions, including typhoons, flooding, and El Niño-induced droughts. These events could disrupt economic activity and corporate operations.\n   - **Implications for Philippine Equities**: Sectors such as agriculture, utilities, and infrastructure are particularly exposed to climate risks. Companies with strong climate resilience strategies, such as ACEN's renewable energy initiatives, may attract ESG-focused investors.\n\n---\n\n### 10. **Fiscal and External Balances**\n   - **Why It Matters**: ASEAN economies pursued fiscal consolidation in 2025, with current account balances improving due to resilient services exports and moderating import growth. However, fiscal tightening could weigh on infrastructure and public services.\n   - **Implications for Philippine Equities**: Reduced government spending could impact infrastructure-related sectors, such as construction and engineering. For example, Ayala Corporation's infrastructure projects may face delays if fiscal constraints persist.\n\n---\n\n### Conclusion\nAn equity analyst should closely monitor these ASEAN-level factors as they directly influence the risk and return dynamics of the Philippine equity market. Key areas of focus include regional GDP growth, China's economic performance, geopolitical tensions, commodity price volatility, and monetary policy divergence. By tracking these indicators, analysts can better assess sectoral vulnerabilities, valuation risks, and potential opportunities in the Philippine market.",
+      "latency_s": 34.13,
+      "prompt_tokens": 14292,
+      "completion_tokens": 1318,
+      "total_tokens": 15610
+    }
+  },
+  {
+    "id": 4,
+    "category": "macro",
+    "question": "Describe the transmission mechanism from BSP rate decisions to PSE banking sector earnings.",
+    "rag": {
+      "answer": "The Bangko Sentral ng Pilipinas (BSP) rate decisions directly influence the Philippine banking sector's earnings, including those of publicly listed banks on the Philippine Stock Exchange (PSE), through several transmission mechanisms:\n\n### 1. **Net Interest Margins (NIM)**\n   - BSP rate adjustments affect the cost of funds for banks and the interest rates they charge on loans. For instance, a reduction in policy rates, such as the cumulative 125 basis points (bps) cut in 2025 ([1]), typically lowers funding costs for banks. This can lead to a compression of net interest margins (NIM) if lending rates adjust downward faster than deposit rates.\n   - However, BDO Unibank's NIM remained relatively stable at 4.3%-4.4% from 2022 to 2025 ([3]), indicating effective management of funding costs and loan pricing despite the BSP's monetary easing.\n\n### 2. **Loan Growth and Credit Demand**\n   - Lower BSP policy rates reduce borrowing costs, stimulating credit demand. This can lead to higher loan volumes, which directly contribute to interest income. For example, BDO Unibank's gross customer loans to deposit ratio remained robust at 84.7%-87.2% ([3]), suggesting healthy lending activity even in a lower interest rate environment.\n   - Conversely, tighter monetary policy, as seen in 2023 when the BSP maintained a high policy rate of 6.50% ([5]), can dampen credit growth due to higher borrowing costs.\n\n### 3. **Asset Quality**\n   - Changes in interest rates can impact borrowers' repayment capacity. A high interest rate environment, such as in 2023, may increase non-performing loans (NPLs) due to higher debt servicing costs. However, BDO Unibank's NPL ratio improved slightly from 1.83% in 2023 to 1.68% in 2025 ([3]), reflecting strong risk management despite monetary policy fluctuations.\n\n### 4. **Liquidity and Funding Costs**\n   - BSP rate decisions influence market liquidity and banks' funding costs. For example, the reduction in the reserve requirement ratio (RRR) in 2024 ([4]) likely improved liquidity in the banking system, reducing funding pressure on banks. This is reflected in BDO Unibank's strong liquidity coverage ratio (121.2%-134.1%) and net stable funding ratio (117.5%-122.1%) ([3]).\n\n### 5. **Non-Interest Income**\n   - Lower interest rates can reduce yields on fixed-income securities held by banks, impacting non-interest income from trading and investment portfolios. However, this effect is not explicitly detailed in the provided excerpts for BDO Unibank.\n\n### 6. **Economic Growth and Banking Activity**\n   - BSP rate decisions indirectly affect the banking sector through their impact on economic growth. For instance, the BSP's monetary easing in 2024 and 2025 ([1], [4]) aimed to support economic activity amid subdued growth prospects. Economic growth influences banking activity, including loan demand, deposit growth, and fee-based income.\n\n### Conclusion:\nThe BSP's monetary policy decisions have a multifaceted impact on the PSE banking sector's earnings. While lower policy rates in 2024-2025 supported credit growth and liquidity, stable NIMs and improved asset quality metrics for BDO Unibank ([3]) suggest effective adaptation to the monetary environment. However, the broader impact on non-interest income and trading gains would require additional data for a comprehensive analysis.",
+      "latency_s": 6.36,
+      "prompt_tokens": 4451,
+      "completion_tokens": 728,
+      "total_tokens": 5179,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.49661242961883545
+        },
+        {
+          "source": "bsp",
+          "doc_type": "monetary_policy",
+          "distance": 0.5168173313140869
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5234744548797607
+        },
+        {
+          "source": "bsp",
+          "doc_type": "monetary_policy",
+          "distance": 0.5402963161468506
+        },
+        {
+          "source": "bsp",
+          "doc_type": "monetary_policy",
+          "distance": 0.549035370349884
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The transmission mechanism from Bangko Sentral ng Pilipinas (BSP) rate decisions to the Philippine Stock Exchange (PSE) banking sector earnings operates through several interconnected channels, impacting both revenue and cost structures of banks. Below is a detailed breakdown of the mechanism:\n\n---\n\n### 1. **Impact on Net Interest Margins (NIMs)**\n- **Policy Rate Cuts**: When the BSP reduces its policy rate (e.g., the reverse repurchase rate, or RRP), it directly lowers the cost of borrowing for banks. This typically leads to a reduction in lending rates offered to customers, which can compress net interest margins (NIMs) if lending rates decline faster than funding costs.\n  - **Example**: In 2025, the BSP implemented cumulative rate cuts totaling 125 basis points, reducing the RRP rate to 4.5%. This easing environment could pressure NIMs for banks like **BDO Unibank**, which reported a NIM of **4.3% in 2025**, as lending rates adjust downward.\n  - **Mitigation**: Banks with a high proportion of low-cost deposits (e.g., current and savings accounts, or CASA) are better positioned to maintain NIMs, as their funding costs are less sensitive to rate changes.\n\n---\n\n### 2. **Loan Growth Stimulation**\n- **Lower Borrowing Costs**: A reduction in policy rates decreases the cost of credit for consumers and businesses, stimulating loan demand across various segments, including consumer loans (e.g., credit cards, auto loans, and mortgages) and corporate loans.\n  - **Example**: In 2025, **BDO Unibank** reported a **13% YoY increase in gross customer loans**, driven by **18% growth in consumer loans** and **11% growth in corporate loans**, reflecting the impact of lower borrowing costs.\n  - **Earnings Impact**: Higher loan volumes translate into increased interest income, partially offsetting the compression in NIMs caused by lower lending rates.\n\n---\n\n### 3. **Asset Quality and Non-Performing Loans (NPLs)**\n- **Improved Borrower Capacity**: Lower interest rates reduce debt servicing costs for borrowers, improving their ability to repay loans and reducing the likelihood of loan defaults. This leads to an improvement in asset quality, as reflected in lower non-performing loan (NPL) ratios.\n  - **Example**: In 2025, **BDO Unibank's NPL ratio** improved to **1.68%** (from 1.83% in 2024), supported by easing inflation and lower interest rates.\n  - **Earnings Impact**: Improved asset quality reduces the need for loan loss provisions, directly boosting profitability.\n\n---\n\n### 4. **Fee-Based Income Growth**\n- **Increased Loan-Related Fees**: Higher loan volumes driven by lower rates also generate additional fee-based income from loan origination, processing, and other related services.\n  - **Example**: In 2025, **BDO Unibank's non-interest income** grew by **9% YoY to PHP 84.6 billion**, partly due to higher fees and commissions linked to increased lending activity.\n\n---\n\n### 5. **Capital Market Activity**\n- **Trading Gains**: Lower interest rates typically lead to a decline in bond yields, increasing the market value of fixed-income securities held by banks. This can result in trading gains, particularly for banks with significant investment portfolios.\n  - **Example**: In 2025, **BDO Unibank** reported higher trading gains as part of its non-interest income, reflecting favorable market conditions driven by the BSP's easing cycle.\n  - **Earnings Impact**: Trading gains provide a supplementary boost to earnings, though they are non-recurring and subject to market volatility.\n\n---\n\n### 6. **Cost of Funding**\n- **Lower Reserve Requirement Ratios (RRR)**: In addition to policy rate cuts, the BSP reduced reserve requirement ratios (RRR) in March 2025, freeing up liquidity in the banking system. For universal and commercial banks, the RRR was reduced by 200 basis points, lowering the opportunity cost of holding reserves and increasing funds available for lending.\n  - **Earnings Impact**: Reduced RRR directly lowers funding costs, enhancing profitability. For example, **BDO Unibank's deposit growth of 10% YoY** to PHP 4.2 trillion in 2025 reflects its ability to leverage lower funding costs to expand its loan book.\n\n---\n\n### 7. **Macroeconomic Feedback Loop**\n- **Economic Growth**: Lower interest rates stimulate overall economic activity by encouraging consumption and investment. This creates a positive feedback loop for banks, as higher economic growth leads to increased demand for financial services, including loans, deposits, and investment products.\n  - **Example**: The Philippine economy grew by **4.4% in 2025**, with domestic demand as a key driver. This supported loan growth for banks like **BDO Unibank** and **BPI**, which reported double-digit loan portfolio expansions.\n\n---\n\n### 8. **Dividend and Valuation Implications**\n- **Higher Valuations**: Lower interest rates reduce the discount rate applied to future cash flows, leading to higher equity valuations for banks. This is particularly relevant for banks with strong earnings growth and high return on equity (ROE).\n  - **Example**: **BDO Unibank's ROCE of 14.4% in 2025** and its dividend payout ratio of **27.9%** (PHP 4.30 per share) make it an attractive investment in a low-rate environment.\n\n---\n\n### Summary of Transmission Mechanism\n1. **Policy Rate Cuts** → Lower borrowing costs → Higher loan demand → Increased interest income.\n2. **Lower RRR** → Reduced funding costs → Improved NIMs and profitability.\n3. **Improved Asset Quality** → Lower NPL ratios → Reduced provisions → Higher net income.\n4. **Increased Fee Income** → Higher loan-related fees → Boost to non-interest income.\n5. **Trading Gains** → Higher bond valuations → Supplementary earnings growth.\n6. **Economic Growth** → Higher demand for financial services → Broad-based earnings growth.\n\n---\n\n### Risks to the Transmission Mechanism\n- **NIM Compression**: If lending rates decline faster than funding costs, NIMs could compress, particularly for banks with a high reliance on interest income.\n- **Loan Quality Risks**: A sharp economic slowdown or external shocks could increase NPLs, offsetting the benefits of lower rates.\n- **Regulatory Risks**: Changes in BSP policies, such as stricter capital requirements, could impact profitability.\n\nIn conclusion, BSP rate decisions have a multifaceted impact on PSE banking sector earnings, influencing NIMs, loan growth, asset quality, and fee income. While lower rates generally create a favorable environment for banks, careful management of risks such as NIM compression and credit quality is essential to sustain profitability.",
+      "latency_s": 21.59,
+      "prompt_tokens": 14290,
+      "completion_tokens": 1445,
+      "total_tokens": 15735
+    }
+  },
+  {
+    "id": 5,
+    "category": "macro",
+    "question": "What does the AMRO outlook imply for an investor allocating between ASEAN equity markets?",
+    "rag": {
+      "answer": "The AMRO outlook provides several key implications for an investor allocating between ASEAN equity markets:\n\n1. **Challenging Global and Regional Environment**: The AMRO reports highlight lingering pandemic effects, geopolitical uncertainties, and weaker global growth prospects as significant risks. These factors suggest that investors should adopt a cautious approach, focusing on markets with stronger domestic resilience and policy frameworks.\n\n2. **Opportunities in Innovation and Infrastructure**: ASEAN economies, particularly those open to technological change and rules-based trade, are positioned to transform risks into growth opportunities. Investors may consider markets like the Philippines, which is part of ASEAN-6, as potential beneficiaries of innovation and infrastructure development initiatives ([1]).\n\n3. **Sectoral and Structural Focus**: The reports emphasize the importance of climate change mitigation and transitioning to net-zero emissions. This creates opportunities in sectors such as renewable energy, green infrastructure, and technology. Investors should look for companies or sectors aligned with these long-term structural trends ([5]).\n\n4. **Monetary Policy and Inflation Risks**: The trade-off between inflation control and growth remains acute in the region. Economies like the Philippines, which are still battling inflation, may see tighter monetary policies, potentially impacting equity market performance in the short term. Investors should monitor central bank actions and inflation trends closely ([5]).\n\n5. **Foreign Direct Investment (FDI) Trends**: While FDI inflows into ASEAN+3 have slowed, they remain a critical driver of growth. Markets with sustained FDI inflows, such as those in ASEAN-6, may offer better growth prospects. However, uneven developments in FDI suggest that investors should differentiate between markets ([2]).\n\n6. **Fiscal Consolidation and Policy Support**: Fiscal consolidation is underway in many ASEAN economies, with a contractionary stance expected in 2023. However, economies with robust revenue growth and targeted fiscal support for vulnerable sectors may provide more stable investment environments. The Philippines, for instance, is highlighted as one of the economies where fiscal policy is adapting to current challenges ([4]).\n\n7. **Equity Market Performance**: ASEAN equity markets have shown mixed performance, with external factors like US monetary policy and global financial conditions influencing capital flows. The Philippines recorded net nonresident purchases in local equity markets in late 2022, indicating some investor confidence. However, volatility remains a concern ([3]).\n\n### Investment Implications:\n- **Diversification**: Given the uneven recovery and risks across ASEAN markets, diversification across countries and sectors is essential.\n- **Focus on Resilient Economies**: Prioritize markets with strong domestic demand, innovation potential, and policy support, such as the Philippines and other ASEAN-6 economies.\n- **Sectoral Opportunities**: Consider sectors aligned with long-term structural trends, such as green energy and technology.\n- **Monitor Policy and Inflation**: Stay alert to monetary and fiscal policy changes, particularly in economies like the Philippines, where inflation remains a challenge.\n\nIn conclusion, while ASEAN equity markets present opportunities, particularly in innovation-driven and climate-focused sectors, investors should remain cautious and selective, focusing on markets with strong fundamentals and policy support.",
+      "latency_s": 18.21,
+      "prompt_tokens": 5176,
+      "completion_tokens": 632,
+      "total_tokens": 5808,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.43770575523376465
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4380338191986084
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.44466739892959595
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4526515007019043
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.453904390335083
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The AMRO (ASEAN+3 Macroeconomic Research Office) outlook provides several key insights for an investor allocating between ASEAN equity markets, emphasizing the importance of domestic demand, sectoral opportunities, and macroeconomic risks. Here are the implications based on the AMRO outlook:\n\n---\n\n### 1. **Focus on Domestic Demand-Driven Economies**\n   - The ASEAN region grew by **4.5% in 2025**, with **domestic demand contributing approximately 60% to regional growth**. Economies with strong domestic demand, such as **Indonesia and the Philippines**, are likely to outperform.\n   - **Implication for Investors**: Allocate a higher weight to equity markets in countries like the Philippines and Indonesia, where consumption and infrastructure development are key growth drivers. Sectors tied to domestic demand, such as consumer goods, retail, and infrastructure, are particularly attractive.\n\n---\n\n### 2. **Sectoral Opportunities in Tourism and Trade**\n   - The recovery in **tourism** and **services exports** is a significant tailwind for ASEAN economies. For instance, **ASEAN-origin tourist arrivals exceeded pre-pandemic levels**, benefiting economies like the Philippines, Thailand, and Vietnam.\n   - **Implication for Investors**: Focus on tourism-related sectors, such as hospitality, transportation, and consumer discretionary, in countries like Thailand and the Philippines. Companies with exposure to the tourism recovery, such as hotel operators and airlines, are well-positioned for growth.\n\n---\n\n### 3. **Cautious Approach to Export-Oriented Economies**\n   - Slower global trade and geopolitical uncertainties are weighing on export-oriented sectors. While **goods exports recovered modestly in 2025**, risks remain, particularly for economies heavily reliant on exports, such as Malaysia and Vietnam.\n   - **Implication for Investors**: Adopt a selective approach to export-driven markets like Malaysia and Vietnam. Focus on resilient export sectors, such as semiconductors and electronics, which showed **23.4% growth in semiconductor exports** in the Philippines.\n\n---\n\n### 4. **Inflation and Monetary Policy Easing**\n   - Regional inflation eased to **3.7% in 2025**, creating room for monetary policy easing across ASEAN. Lower interest rates are supportive of equity valuations, particularly in interest rate-sensitive sectors like banking, real estate, and infrastructure.\n   - **Implication for Investors**: Allocate to banking and real estate sectors in countries with aggressive monetary easing, such as the Philippines, where the BSP reduced the policy rate to **4.5%** in 2025. Lower borrowing costs and improving liquidity conditions are likely to boost these sectors.\n\n---\n\n### 5. **Resilience of Financial Systems**\n   - ASEAN economies pursued fiscal consolidation in 2025, with improved current account balances due to resilient services exports and moderating import growth. This enhances macroeconomic stability and reduces risks for equity investors.\n   - **Implication for Investors**: Favor markets with strong fiscal and external balances, such as Singapore and the Philippines, as these economies are better positioned to weather external shocks.\n\n---\n\n### 6. **Risks to Monitor**\n   - **Slower-than-expected growth in China**: Could reduce ASEAN+3 growth by **1.7 percentage points**, impacting export-oriented sectors.\n   - **Geopolitical tensions**: Heightened risks from U.S.-China rivalry and regional disputes could disrupt trade and investment flows.\n   - **Climate-related risks**: Vulnerabilities to natural disasters, particularly in the Philippines, could disrupt economic activity and corporate operations.\n   - **Implication for Investors**: Diversify across ASEAN markets to mitigate country-specific risks. Focus on sectors aligned with structural trends, such as digitalization and renewable energy, which are less exposed to cyclical and geopolitical risks.\n\n---\n\n### 7. **Opportunities in Structural Trends**\n   - **Digitalization**: The region’s digital transformation presents growth opportunities in e-commerce, fintech, and IT services.\n   - **Green Energy Transition**: Investments in renewable energy and energy efficiency could drive growth in the energy and industrial sectors.\n   - **Demographic Dividend**: The Philippines, with its young and growing workforce, is well-positioned to benefit from these trends.\n   - **Implication for Investors**: Allocate to technology and renewable energy sectors across ASEAN, with a focus on markets like the Philippines and Vietnam, which are actively investing in these areas.\n\n---\n\n### Conclusion\nThe AMRO outlook suggests that an investor allocating between ASEAN equity markets should prioritize economies with strong domestic demand, such as the Philippines and Indonesia, while being selective in export-oriented markets like Malaysia and Vietnam. Sectoral opportunities in tourism, banking, real estate, and renewable energy are particularly attractive, supported by easing inflation and accommodative monetary policies. However, investors should remain vigilant about macroeconomic risks, including slower growth in China, geopolitical tensions, and climate-related vulnerabilities, and diversify their portfolios accordingly.",
+      "latency_s": 16.54,
+      "prompt_tokens": 14291,
+      "completion_tokens": 997,
+      "total_tokens": 15288
+    }
+  },
+  {
+    "id": 6,
+    "category": "equity",
+    "question": "Apply a dividend discount model framework to BDO Unibank given available data. What are the key assumptions?",
+    "rag": {
+      "answer": "To apply a Dividend Discount Model (DDM) framework to BDO Unibank using the provided data, we need to calculate the intrinsic value of the stock based on its expected future dividends and the required rate of return. Below is the structured analysis:\n\n---\n\n### **Key Data Points from the Excerpts**\n1. **Dividends**:\n   - Cash Dividends per Common Share (2025): **PHP 4.30**.\n   - Dividend Growth Rate (implied from historical growth): Cash dividends grew from PHP 3.75 in 2024 to PHP 4.30 in 2025, indicating a **14.7% growth rate**.\n\n2. **Earnings and Payout**:\n   - Dividend Payout Ratio (2025): **27.9%**.\n   - Basic Earnings per Share (2025): **PHP 16.28**.\n\n3. **Required Rate of Return**:\n   - The Price-Earnings Ratio (2025): **8.3x**.\n   - Price-to-Book Ratio (2025): **1.1x**.\n   - Share Price (2025): **PHP 134.60**.\n\n4. **Growth Assumptions**:\n   - BDO’s net income grew by **6%** in 2025, driven by core business expansion.\n   - Book Value per Share increased by **11%**, reflecting sustained profitability.\n   - The Philippine GDP growth rate slowed to **4.4%** in 2025, which may moderate future growth expectations.\n\n---\n\n### **Dividend Discount Model Framework**\nThe DDM formula for valuing a stock is:\n\n\\[\nP_0 = \\frac{D_1}{r - g}\n\\]\n\nWhere:\n- \\(P_0\\): Intrinsic value of the stock.\n- \\(D_1\\): Expected dividend in the next year.\n- \\(r\\): Required rate of return.\n- \\(g\\): Dividend growth rate.\n\n---\n\n### **Key Assumptions**\n1. **Dividend Growth Rate (\\(g\\))**:\n   - Historical dividend growth (2024 to 2025) was **14.7%**. However, given the slowing GDP growth (4.4%) and moderate net income growth (6%), a more conservative long-term growth rate of **6%-8%** is reasonable.\n\n2. **Required Rate of Return (\\(r\\))**:\n   - Using the Price-Earnings Ratio (8.3x) and the implied earnings yield (\\(1/PE\\)), the required rate of return can be estimated at **12%**.\n\n3. **Expected Dividend (\\(D_1\\))**:\n   - Assuming a **6%-8% growth** in dividends, the expected dividend for 2026 (\\(D_1\\)) is:\n     \\[\n     D_1 = 4.30 \\times (1 + g)\n     \\]\n     For \\(g = 7\\%\\), \\(D_1 = 4.30 \\times 1.07 = 4.60\\).\n\n---\n\n### **Intrinsic Value Calculation**\nUsing the DDM formula with \\(g = 7\\%\\) and \\(r = 12\\%\\):\n\\[\nP_0 = \\frac{4.60}{0.12 - 0.07} = \\frac{4.60}{0.05} = 92.00\n\\]\n\n---\n\n### **Analysis and Sensitivity**\n- **Base Case**: The intrinsic value of BDO Unibank is **PHP 92.00** under the assumptions of a 7% dividend growth rate and a 12% required rate of return.\n- **Sensitivity**:\n  - If \\(g = 6\\%\\), \\(P_0 = \\frac{4.56}{0.12 - 0.06} = 76.00\\).\n  - If \\(g = 8\\%\\), \\(P_0 = \\frac{4.64}{0.12 - 0.08} = 116.00\\).\n\n---\n\n### **Conclusion**\nThe DDM suggests that BDO Unibank's intrinsic value is **PHP 92.00** under a 7% dividend growth assumption. This is below the current market price of **PHP 134.60**, implying the stock may be overvalued based on dividend fundamentals. However, this analysis does not account for non-dividend factors such as capital appreciation potential, non-interest income growth, or macroeconomic recovery, which could justify the higher market price.",
+      "latency_s": 15.17,
+      "prompt_tokens": 5273,
+      "completion_tokens": 944,
+      "total_tokens": 6217,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.45082926750183105
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.46595460176467896
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.47564762830734253
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4784475564956665
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4785575866699219
+        }
+      ]
+    },
+    "kb": {
+      "answer": "To apply the **Dividend Discount Model (DDM)** to **BDO Unibank**, we will use the available data from the knowledge base and outline the key assumptions required for the valuation. The DDM framework assumes that the value of a stock is the present value of its future dividends.\n\n---\n\n### **Dividend Discount Model (DDM) Formula**\nThe general formula for the DDM is:\n\n\\[\nP_0 = \\frac{D_1}{r - g}\n\\]\n\nWhere:\n- \\( P_0 \\): Intrinsic value of the stock today.\n- \\( D_1 \\): Expected dividend per share in the next year.\n- \\( r \\): Required rate of return (cost of equity).\n- \\( g \\): Dividend growth rate.\n\n---\n\n### **Key Data Points for BDO Unibank**\nFrom the knowledge base:\n1. **2025 Dividend Per Share (DPS)**: PHP 4.30.\n2. **Dividend Payout Ratio**: 27.9%.\n3. **Earnings Per Share (EPS)**: PHP 16.82.\n4. **Return on Common Equity (ROCE)**: 14.4%.\n5. **Net Income Growth (2024 to 2025)**: 6%.\n6. **Cost of Equity (r)**: Not explicitly provided; we will estimate it based on assumptions.\n\n---\n\n### **Key Assumptions**\n1. **Dividend Growth Rate (g)**:\n   - The dividend growth rate is assumed to align with the long-term earnings growth rate, as dividends are typically a function of earnings.\n   - BDO's net income grew by **6% YoY in 2025**, and we assume this growth rate will persist in the near term.\n   - Long-term growth may moderate to align with GDP growth and sector trends. For simplicity, we assume a **long-term growth rate of 5%**.\n\n2. **Required Rate of Return (r)**:\n   - The required rate of return is typically derived using the **Capital Asset Pricing Model (CAPM)**:\n     \\[\n     r = R_f + \\beta (R_m - R_f)\n     \\]\n     - \\( R_f \\): Risk-free rate (e.g., Philippine 10-year government bond yield).\n     - \\( \\beta \\): BDO's beta (not provided in the knowledge base; assume **1.2** based on typical banking sector betas).\n     - \\( R_m - R_f \\): Equity risk premium (assume **6%**, a standard assumption for emerging markets).\n     - Assume \\( R_f = 5.5% \\) (based on BSP's monetary easing and historical bond yields).\n     - Estimated \\( r = 5.5\\% + 1.2(6\\%) = 12.7\\% \\).\n\n3. **Next Year's Dividend (D1)**:\n   - Using the 2025 DPS of PHP 4.30 and assuming a **6% growth rate**, the expected dividend in 2026 is:\n     \\[\n     D_1 = 4.30 \\times (1 + 0.06) = 4.558\n     \\]\n\n---\n\n### **DDM Calculation**\nUsing the formula:\n\\[\nP_0 = \\frac{D_1}{r - g}\n\\]\n\nSubstitute the values:\n- \\( D_1 = 4.558 \\)\n- \\( r = 12.7\\% = 0.127 \\)\n- \\( g = 6\\% = 0.06 \\)\n\n\\[\nP_0 = \\frac{4.558}{0.127 - 0.06} = \\frac{4.558}{0.067} = 68.03\n\\]\n\n---\n\n### **Intrinsic Value of BDO Unibank**\nThe intrinsic value of BDO Unibank's stock, based on the DDM framework, is approximately **PHP 68.03 per share**.\n\n---\n\n### **Key Considerations and Sensitivities**\n1. **Growth Rate (g)**:\n   - If the dividend growth rate is higher or lower than 6%, the intrinsic value will change significantly. For example:\n     - At \\( g = 5\\% \\): \\( P_0 = \\frac{4.558}{0.127 - 0.05} = 59.19 \\).\n     - At \\( g = 7\\% \\): \\( P_0 = \\frac{4.558}{0.127 - 0.07} = 78.56 \\).\n\n2. **Required Rate of Return (r)**:\n   - A higher cost of equity (e.g., due to increased risk premiums or higher interest rates) would reduce the intrinsic value. For example:\n     - At \\( r = 13.5\\% \\): \\( P_0 = \\frac{4.558}{0.135 - 0.06} = 60.77 \\).\n\n3. **Dividend Policy**:\n   - BDO's dividend payout ratio of 27.9% is relatively low, meaning a significant portion of earnings is retained for growth. If the payout ratio increases, the DPS and intrinsic value would rise.\n\n4. **Macroeconomic Risks**:\n   - Slower GDP growth (4.4% in 2025) and potential headwinds in the banking sector could impact earnings growth and, consequently, dividend growth.\n\n---\n\n### **Conclusion**\nBased on the DDM framework, BDO Unibank's intrinsic value is estimated at **PHP 68.03 per share**, assuming a 6% dividend growth rate and a 12.7% required rate of return. Investors should monitor key variables such as earnings growth, dividend policy, and macroeconomic conditions, as these factors significantly influence the valuation.",
+      "latency_s": 25.29,
+      "prompt_tokens": 14297,
+      "completion_tokens": 1200,
+      "total_tokens": 15497
+    }
+  },
+  {
+    "id": 7,
+    "category": "equity",
+    "question": "What P/B multiple is appropriate for Philippine banks and why? How does it compare to regional peers?",
+    "rag": {
+      "answer": "The provided excerpts do not contain sufficient information to determine an appropriate Price-to-Book (P/B) multiple for Philippine banks or to compare it to regional peers. While the excerpts provide BDO Unibank's P/B ratio (1.1x in 2025, down from 1.3x in 2024), they do not include data on the broader Philippine banking sector or regional peers in ASEAN markets. \n\nTo assess an appropriate P/B multiple, one would typically consider factors such as:\n- **Return on Equity (ROE):** Higher ROE generally supports higher P/B multiples. BDO's ROE is 14.4% in 2025, which is relatively strong.\n- **Growth Prospects:** Philippine GDP growth slowed to 4.4% in 2025, which may weigh on banking sector valuations. However, private sector investments and household consumption remain supportive.\n- **Asset Quality:** BDO's NPL ratio improved to 1.68% in 2025, with strong NPL coverage of 133.1%, indicating robust asset quality.\n- **Regulatory Environment:** The BSP's accommodative monetary policy (125 bps rate cuts in 2025) could support loan growth and profitability, positively influencing valuations.\n\nFor a regional comparison, data on ASEAN peers' P/B ratios, ROE, and economic conditions would be necessary, none of which are provided in the excerpts.",
+      "latency_s": 6.05,
+      "prompt_tokens": 5238,
+      "completion_tokens": 290,
+      "total_tokens": 5528,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.41247737407684326
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.44458651542663574
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4897429943084717
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.504511296749115
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5071048736572266
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The knowledge base does not provide specific comparative data on the price-to-book (P/B) multiples of Philippine banks relative to their regional peers. However, it does offer insights into the factors influencing P/B multiples for Philippine banks, which can help assess their appropriateness.\n\n### P/B Multiples for Philippine Banks\nPhilippine banks, such as **BDO Unibank** and **Bank of the Philippine Islands (BPI)**, are trading at P/B multiples that reflect their strong fundamentals, robust capital adequacy, and improving asset quality:\n- **BDO Unibank**: P/B ratio of **1.1x**.\n- **BPI**: P/B ratio not explicitly stated but implied to be in a similar range, given its strong financial metrics.\n\nThese multiples are supported by:\n1. **Strong Capital Adequacy**: Both BDO and BPI maintain capital adequacy ratios (CARs) well above regulatory requirements (e.g., BDO's CAR of **14.9%** and BPI's CAR of **14.8%**).\n2. **Improving Asset Quality**: Non-performing loan (NPL) ratios are declining, with BDO at **1.68%** and BPI at **2.18%**, supported by high NPL coverage ratios (e.g., BDO's **133%**).\n3. **Earnings Growth**: Both banks reported solid net income growth in 2025, with BDO's net income up **6% YoY** to PHP 87.2 billion and BPI's net income up **7% YoY** to PHP 66.6 billion.\n4. **Resilient Loan Growth**: Double-digit loan growth (e.g., BDO's **13% YoY** and BPI's **15% YoY**) reflects strong demand across consumer and corporate segments.\n\n### Factors Supporting P/B Multiples\n- **Economic Environment**: The easing monetary policy by the Bangko Sentral ng Pilipinas (BSP), with cumulative rate cuts of **125 basis points** in 2025, supports credit growth and reduces funding costs, which are favorable for banks.\n- **Profitability Metrics**: High return on equity (ROE) figures, such as BDO's **14.4%**, justify a premium P/B multiple.\n- **Market Leadership**: BDO and BPI are market leaders with diversified revenue streams, which typically command higher P/B multiples compared to smaller or less diversified banks.\n\n### Comparison to Regional Peers\nThe knowledge base does not provide specific P/B multiples for banks in other ASEAN markets, such as Indonesia, Malaysia, or Thailand. However, regional banks often trade at varying P/B multiples depending on:\n1. **Economic Growth**: Faster-growing economies like Indonesia may support higher P/B multiples for their banks due to stronger loan growth prospects.\n2. **Asset Quality**: Banks in countries with higher NPL ratios or weaker risk management practices may trade at lower P/B multiples.\n3. **Regulatory Environment**: Differences in capital adequacy requirements and monetary policy stances can influence valuation multiples.\n\n### Analytical Implications\n- Philippine banks' P/B multiples of around **1.1x** appear reasonable given their strong fundamentals, improving asset quality, and robust profitability metrics.\n- Regional peers in faster-growing economies or with higher ROEs may trade at slightly higher P/B multiples, while banks in markets with weaker fundamentals or higher risks may trade at lower multiples.\n\nIf specific regional P/B multiples are required for a detailed comparison, that information is not available in the knowledge base. However, the Philippine banking sector's strong fundamentals suggest its P/B multiples are competitive within the ASEAN region.",
+      "latency_s": 24.27,
+      "prompt_tokens": 14295,
+      "completion_tokens": 758,
+      "total_tokens": 15053
+    }
+  },
+  {
+    "id": 8,
+    "category": "equity",
+    "question": "Conduct a DuPont analysis on SM Prime Holdings based on the available information.",
+    "rag": {
+      "answer": "The DuPont analysis breaks down Return on Equity (ROE) into three components: **Net Profit Margin**, **Asset Turnover**, and **Equity Multiplier**. Using the provided data, we calculate these components for SM Prime Holdings for 2025.\n\n---\n\n### **1. Formula for ROE (DuPont Analysis):**\nROE = (Net Income / Revenue) × (Revenue / Total Assets) × (Total Assets / Equity)\n\nWhere:\n- **Net Profit Margin** = Net Income / Revenue\n- **Asset Turnover** = Revenue / Total Assets\n- **Equity Multiplier** = Total Assets / Equity\n\n---\n\n### **2. Data for 2025:**\n- **Net Income**: Php 48.85 billion\n- **Revenue**: Php 141.11 billion\n- **Total Assets**: Php 1,093.88 billion\n- **Equity (attributable to Parent)**: Php 465.56 billion\n\n---\n\n### **3. Calculations:**\n\n#### **a. Net Profit Margin:**\nNet Profit Margin = Net Income / Revenue  \n= Php 48.85 billion / Php 141.11 billion  \n= **34.62%**\n\n#### **b. Asset Turnover:**\nAsset Turnover = Revenue / Total Assets  \n= Php 141.11 billion / Php 1,093.88 billion  \n= **0.129** (or 12.9%)\n\n#### **c. Equity Multiplier:**\nEquity Multiplier = Total Assets / Equity  \n= Php 1,093.88 billion / Php 465.56 billion  \n= **2.35**\n\n---\n\n### **4. ROE Calculation:**\nROE = Net Profit Margin × Asset Turnover × Equity Multiplier  \n= 34.62% × 0.129 × 2.35  \n= **10.5%**\n\n---\n\n### **5. Interpretation:**\nSM Prime Holdings achieved an ROE of **10.5%** in 2025. This is consistent with the reported **11% ROE** in the financial summary, accounting for rounding differences. The breakdown shows:\n- A strong **Net Profit Margin** of 34.62%, indicating efficient cost management and profitability.\n- A relatively low **Asset Turnover** of 0.129, reflecting the capital-intensive nature of the real estate industry.\n- A moderate **Equity Multiplier** of 2.35, suggesting prudent leverage usage.\n\nThis analysis highlights SM Prime's profitability and efficient use of equity, supported by its diversified portfolio and recurring income streams.",
+      "latency_s": 4.93,
+      "prompt_tokens": 4902,
+      "completion_tokens": 532,
+      "total_tokens": 5434,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.41967934370040894
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4384235143661499
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.452836811542511
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.45373106002807617
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4611881375312805
+        }
+      ]
+    },
+    "kb": {
+      "answer": "To conduct a **DuPont analysis** for SM Prime Holdings (SMPH) based on the available information, we will break down the **Return on Equity (ROE)** into its three components: **Net Profit Margin**, **Asset Turnover**, and **Equity Multiplier**. The formula for DuPont analysis is:\n\n\\[\nROE = \\text{Net Profit Margin} \\times \\text{Asset Turnover} \\times \\text{Equity Multiplier}\n\\]\n\nWhere:\n- **Net Profit Margin** = Net Income / Revenue\n- **Asset Turnover** = Revenue / Total Assets\n- **Equity Multiplier** = Total Assets / Total Equity\n\n### Step 1: Gather the relevant data\nFrom the knowledge base, the following data points for SMPH in 2025 are available:\n- **Net Income**: ₱48.85 billion\n- **Revenue**: ₱141.11 billion\n- **Total Assets**: ₱1.09 trillion\n- **Net Debt-to-Equity Ratio**: 46:54 (implying Total Equity = 54% of Total Assets)\n\nUsing the Net Debt-to-Equity Ratio, we calculate **Total Equity**:\n\\[\n\\text{Total Equity} = 54\\% \\times \\text{Total Assets} = 0.54 \\times ₱1.09 \\, \\text{trillion} = ₱588.6 \\, \\text{billion}\n\\]\n\n### Step 2: Calculate the components\n#### 1. Net Profit Margin\n\\[\n\\text{Net Profit Margin} = \\frac{\\text{Net Income}}{\\text{Revenue}} = \\frac{₱48.85 \\, \\text{billion}}{₱141.11 \\, \\text{billion}} = 34.6\\%\n\\]\n\n#### 2. Asset Turnover\n\\[\n\\text{Asset Turnover} = \\frac{\\text{Revenue}}{\\text{Total Assets}} = \\frac{₱141.11 \\, \\text{billion}}{₱1.09 \\, \\text{trillion}} = 0.1294 \\, \\text{(or 0.13x)}\n\\]\n\n#### 3. Equity Multiplier\n\\[\n\\text{Equity Multiplier} = \\frac{\\text{Total Assets}}{\\text{Total Equity}} = \\frac{₱1.09 \\, \\text{trillion}}{₱588.6 \\, \\text{billion}} = 1.85\n\\]\n\n### Step 3: Calculate ROE\n\\[\nROE = \\text{Net Profit Margin} \\times \\text{Asset Turnover} \\times \\text{Equity Multiplier}\n\\]\n\\[\nROE = 34.6\\% \\times 0.13 \\times 1.85 = 8.3\\%\n\\]\n\n### Step 4: Interpretation\nThe **Return on Equity (ROE)** for SM Prime Holdings in 2025 is approximately **8.3%**, which reflects the company's ability to generate returns for its shareholders. Breaking it down:\n- The **Net Profit Margin** of 34.6% indicates strong profitability, driven by SMPH's efficient cost management and high-margin rental income from its mall operations.\n- The **Asset Turnover** of 0.13x is relatively low, reflecting the capital-intensive nature of SMPH's business, where significant assets (e.g., malls, residential properties) are required to generate revenue.\n- The **Equity Multiplier** of 1.85 suggests moderate leverage, with SMPH using a balanced mix of debt and equity to finance its operations.\n\nThis DuPont analysis highlights that SMPH's ROE is primarily driven by its high Net Profit Margin, while its low Asset Turnover and moderate leverage slightly constrain overall returns.",
+      "latency_s": 27.42,
+      "prompt_tokens": 14290,
+      "completion_tokens": 816,
+      "total_tokens": 15106
+    }
+  },
+  {
+    "id": 9,
+    "category": "equity",
+    "question": "How would you value Ayala Corporation as a conglomerate discount structure? What discount to NAV is justified?",
+    "rag": {
+      "answer": "The provided excerpts do not contain sufficient information to fully value Ayala Corporation as a conglomerate or determine a justified discount to its Net Asset Value (NAV). However, I can outline a professional approach based on the available data and standard valuation practices for conglomerates:\n\n### 1. **Key Considerations for Valuation**:\n   - **Core Earnings and Growth**: Ayala Corporation reported record core net income of ₱48.3 billion in 2025, a 7% increase from 2024, with core equity earnings of ₱61.7 billion (6% year-on-year growth). These figures indicate strong operational performance across its portfolio.\n   - **Portfolio Composition**: Ayala operates in high-value sectors such as real estate, financial institutions, telecom, energy, and consumer retail. Emerging businesses like AC Health, ACMobility, and AC Logistics are narrowing losses or turning profitable, which could enhance future NAV.\n   - **Capital Allocation**: The company emphasizes disciplined capital allocation, with ₱181 billion in CAPEX in 2025 and plans for ₱220-230 billion in 2026. This reflects a focus on growth in core and emerging businesses while rationalizing underperforming assets.\n   - **Portfolio Rationalization**: Ayala has exited non-scalable or unprofitable businesses, which improves its overall portfolio quality. Ten entities were rationalized in 2025, eliminating recurring losses.\n   - **Dividends**: Ayala consistently pays dividends, with a 10% increase in common share dividends in 2025 (₱4.605 per share). This enhances shareholder returns and reflects financial stability.\n\n### 2. **Conglomerate Discount Justification**:\n   - Conglomerates often trade at a discount to NAV due to:\n     - **Complexity and Lack of Transparency**: Investors may find it challenging to assess the value of diverse businesses.\n     - **Capital Allocation Concerns**: Potential inefficiencies in allocating capital across segments.\n     - **Holding Company Costs**: Additional costs at the parent level reduce overall returns.\n   - Ayala mitigates some of these concerns through strong governance, transparency, and a focus on portfolio rationalization. However, external risks (e.g., geopolitical uncertainties, macroeconomic challenges) and underperformance in some segments (e.g., ACMobility, AC Logistics) could justify a discount.\n\n### 3. **Indicative Discount to NAV**:\n   - Based on industry norms for diversified conglomerates in ASEAN markets, conglomerate discounts typically range from **15% to 30%** of NAV.\n   - Given Ayala’s strong governance, improving profitability in emerging businesses, and disciplined capital allocation, a **lower-end discount of 15-20%** may be justified. However, the persistence of losses in certain segments and external uncertainties could push this closer to **20-25%**.\n\n### 4. **Next Steps for Valuation**:\n   To determine a precise NAV and discount:\n   - **NAV Calculation**: Sum the fair value of Ayala’s listed subsidiaries (e.g., Ayala Land, BPI, Globe, ACEN) and unlisted businesses (e.g., AC Health, ACMobility) based on market prices, earnings multiples, or DCF valuations.\n   - **Adjustments**: Deduct holding company debt and apply a conglomerate discount based on the factors above.\n\nWithout detailed financial data (e.g., segment-level valuations, debt levels, market prices of listed subsidiaries), a precise NAV or discount cannot be calculated.",
+      "latency_s": 9.06,
+      "prompt_tokens": 5253,
+      "completion_tokens": 724,
+      "total_tokens": 5977,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.44131892919540405
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.46076518297195435
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.46168315410614014
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4637758731842041
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.46637028455734253
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The valuation of Ayala Corporation as a conglomerate should consider its diversified portfolio, sectoral contributions, and the typical conglomerate discount applied to account for structural inefficiencies, complexity, and potential cross-subsidization among its subsidiaries. Based on the knowledge base, here is an analysis of Ayala Corporation's valuation and the justification for a discount to its net asset value (NAV):\n\n---\n\n### 1. **Net Asset Value (NAV) Approach**\nAyala Corporation’s valuation should begin with a sum-of-the-parts (SOTP) analysis, where the NAV is calculated by aggregating the intrinsic value of its key subsidiaries and investments. Based on the knowledge base, the following are the key contributors to Ayala's NAV:\n\n#### Key Subsidiaries and Contributions:\n- **Ayala Land (ALI)**: Core net income of ₱30.6 billion (+8% YoY) in 2025, with a strong land bank of over 9,000 hectares and AREIT assets under management (AUM) of ₱139.3 billion. ALI is a significant earnings driver and a leader in the Philippine real estate market.\n- **Bank of the Philippine Islands (BPI)**: Net income of ₱66.6 billion (+7% YoY) in 2025, with a robust loan portfolio (+15% YoY) and improving asset quality (NPL ratio of 2.18%). BPI is a key contributor to Ayala's earnings stability.\n- **Globe Telecom**: Gross service revenues of ₱165.1 billion in 2025, with EBITDA of ₱87.6 billion. Despite a slight decline in core net income (-3% YoY), Globe remains a critical asset in the telecommunications sector.\n- **ACEN**: Renewable energy capacity of 7 GW in 2025, with a core net income of ₱6.3 billion (+4% YoY). ACEN's focus on renewable energy aligns with long-term ESG trends.\n- **AC Health**: Turned profitable in 2025, with a net income of ₱34 million and a 2.5x increase in EBITDA to ₱1.5 billion. While still a smaller contributor, AC Health represents growth potential in healthcare.\n- **Other Investments**: Includes stakes in Mynt (GCash), AC Infrastructure, and other ventures.\n\n#### NAV Calculation:\nThe NAV is derived by summing the market value (or intrinsic value) of each subsidiary, adjusted for Ayala's ownership stake, and subtracting parent-level net debt. Ayala's **parent net debt-to-equity ratio improved to 0.76x in 2025**, with parent net debt reduced by 18% to ₱136.3 billion.\n\n---\n\n### 2. **Conglomerate Discount**\nConglomerates typically trade at a discount to NAV due to several factors:\n- **Structural Inefficiencies**: Complexity in managing diverse businesses and potential cross-subsidization among subsidiaries.\n- **Holding Company Costs**: Parent-level expenses and debt servicing reduce the effective value available to shareholders.\n- **Market Perception**: Investors may prefer direct exposure to individual subsidiaries rather than the holding company.\n- **Liquidity and Transparency**: Limited liquidity in some subsidiaries and lack of transparency in cross-company synergies can justify a discount.\n\n#### Typical Conglomerate Discounts:\n- In emerging markets like the Philippines, conglomerate discounts typically range from **20% to 40%** of NAV, depending on the quality of the portfolio, governance, and market conditions.\n- For Ayala Corporation, a **25%-30% discount** to NAV is justified, given:\n  - **Strong Governance and Execution**: Ayala has a proven track record of disciplined capital allocation, deleveraging, and strategic divestments (e.g., exits from non-core businesses in 2025).\n  - **High-Quality Portfolio**: Subsidiaries like ALI, BPI, and ACEN are market leaders in their respective sectors, reducing the need for a higher discount.\n  - **Growth Potential**: Exposure to high-growth sectors such as renewable energy, healthcare, and digital payments (via Mynt/GCash) supports a lower discount.\n  - **Risks**: Slower GDP growth (4.4% in 2025), affordability challenges in real estate, and regulatory risks in energy and telecoms justify applying a moderate discount.\n\n---\n\n### 3. **Justified Discount to NAV**\nA **25%-30% discount to NAV** is appropriate for Ayala Corporation, reflecting its strong fundamentals, diversified portfolio, and governance quality, balanced against macroeconomic and sector-specific risks.\n\n#### Example Valuation:\nAssume Ayala's NAV per share is calculated at **₱1,000** based on the SOTP analysis. Applying a 25%-30% discount:\n- **Fair Value per Share**: ₱700–₱750.\n\n---\n\n### 4. **Investment Implications**\n- **Upside Potential**: If the market applies a higher discount (e.g., 35%-40%), Ayala could trade below its intrinsic value, creating an attractive entry point for long-term investors.\n- **Catalysts for Re-Rating**:\n  - Continued deleveraging at the parent level.\n  - Strong earnings growth from key subsidiaries (e.g., ALI, BPI, ACEN).\n  - Monetization of non-core assets and reinvestment into high-growth areas.\n  - Improved macroeconomic conditions, including GDP growth recovery to 5%-6% in 2026.\n\n---\n\n### Conclusion\nAyala Corporation's justified discount to NAV is **25%-30%**, reflecting its high-quality portfolio, strong governance, and exposure to growth sectors. Investors should monitor macroeconomic risks, sectoral trends, and capital allocation decisions to assess potential re-rating opportunities.",
+      "latency_s": 51.43,
+      "prompt_tokens": 14296,
+      "completion_tokens": 1200,
+      "total_tokens": 15496
+    }
+  },
+  {
+    "id": 10,
+    "category": "equity",
+    "question": "Compare the investment cases for BDO vs a regional ASEAN bank. What additional data would you need?",
+    "rag": {
+      "answer": "Based on the provided excerpts, here is a comparison of the investment case for BDO Unibank (BDO) versus a generic regional ASEAN bank. The analysis is limited to the data provided, and additional data requirements are outlined below.\n\n---\n\n### **Investment Case for BDO Unibank**\n1. **Market Leadership and Growth**:\n   - BDO is the largest bank in the Philippines, with a consolidated domestic network of 1,994 branches and over 7,700 teller machines as of 2025 ([2]).\n   - Gross loans grew by 13% in 2025, supported by double-digit growth across all market segments ([3]).\n   - Consumer loans grew by 18%, driven by credit cards (+32%), auto loans (+14%), and home loans (+10%) ([2], [3]).\n   - Total deposits increased by 10%, with a CASA ratio of 68%, one of the highest in the industry ([3], [5]).\n\n2. **Profitability and Asset Quality**:\n   - Net income reached PHP 87.2 billion in 2025, a 6% YoY increase, with ROCE at 14.4% ([3]).\n   - NPL ratio improved to 1.68% from 1.83% in 2024, with NPL coverage at 133% ([2], [3]).\n   - CET1 ratio stood at 13.8%, reflecting a stable capital position ([3]).\n\n3. **Digital and Operational Innovations**:\n   - BDO has invested heavily in digital transformation, including self-service technologies, real-time video consultations (BDO Connect), and biometric authentication ([2], [5]).\n   - These initiatives enhance customer experience, improve operational efficiency, and strengthen the CASA base ([5]).\n\n4. **ESG and Capital Markets Leadership**:\n   - Issued the largest ASEAN Sustainability Bond in the Philippines (PHP 115 billion) and a USD 500 million fixed-rate note in 2025 ([5]).\n   - BDO Capital dominates the Philippine debt capital markets with a 97% share by volume and 73% by deal count ([5]).\n\n5. **Risk Management**:\n   - BDO maintains a disciplined approach to liquidity and portfolio management, with 18% of its balance sheet allocated to investments ([5]).\n   - The bank’s risk management framework ensures precision in capital deployment and shareholder returns ([3]).\n\n---\n\n### **Investment Case for a Generic Regional ASEAN Bank**\n1. **Credit Growth**:\n   - Credit growth trends in ASEAN-6 countries (including the Philippines) have been uneven. For example, credit to the private nonfinancial sector has shown variability across countries ([1]).\n   - Specific growth rates for other ASEAN banks are not provided, but BDO’s 13% loan growth appears to be above the regional average.\n\n2. **Asset Quality**:\n   - Nonperforming loan (NPL) ratios in ASEAN-5 countries (Indonesia, Malaysia, the Philippines, Singapore, and Thailand) have generally remained stable or improved ([1]).\n   - BDO’s NPL ratio of 1.68% compares favorably to regional peers, though exact NPL ratios for other ASEAN banks are not provided.\n\n3. **Capital Adequacy**:\n   - Capital adequacy ratios (CARs) for ASEAN banks vary but are generally above the minimum requirement of 10% ([1]).\n   - BDO’s CET1 ratio of 13.8% is competitive, though a direct comparison with regional peers would require specific CAR data for other banks.\n\n4. **Market Position and Scale**:\n   - Regional ASEAN banks may benefit from larger cross-border operations and diversified revenue streams compared to BDO, which is primarily focused on the Philippine market.\n   - BDO’s expansion into underserved markets and cross-border lending initiatives suggest a strategy to mitigate this limitation ([2], [3]).\n\n5. **ESG and Sustainability**:\n   - ASEAN banks have been active in sustainable finance, but BDO’s PHP 115 billion ASEAN Sustainability Bond issuance is a standout achievement ([5]).\n   - Comparative data on ESG initiatives for other ASEAN banks is not provided.\n\n---\n\n### **Additional Data Required for a Comprehensive Comparison**\n1. **Financial Metrics for Regional ASEAN Banks**:\n   - Loan growth, deposit growth, net income, ROE/ROA, and NPL ratios for specific ASEAN banks.\n   - CASA ratios and other funding metrics to compare cost efficiency.\n\n2. **Market Position**:\n   - Market share data for regional ASEAN banks in their respective countries and across ASEAN markets.\n   - Comparative scale of branch and digital networks.\n\n3. **Capital Adequacy**:\n   - CET1 and total CARs for other ASEAN banks to benchmark BDO’s capital strength.\n\n4. **ESG and Sustainability**:\n   - Details on ESG initiatives, green bond issuances, and sustainability-linked loans for regional ASEAN banks.\n\n5. **Macroeconomic Context**:\n   - Country-specific economic growth rates, interest rate trends, and regulatory environments across ASEAN markets.\n\n6. **Valuation Metrics**:\n   - Price-to-earnings (P/E), price-to-book (P/B), and dividend yield comparisons for BDO and regional ASEAN banks.\n\n7. **Risk Factors**:\n   - Exposure to foreign exchange volatility, geopolitical risks, and sector-specific risks for regional ASEAN banks.\n\n---\n\n### **Conclusion**\nBDO presents a strong investment case due to its market leadership, robust loan and deposit growth, improving asset quality, and focus on digital innovation and ESG initiatives. However, a comprehensive comparison with regional ASEAN banks requires additional data on financial performance, market position, and macroeconomic factors.",
+      "latency_s": 19.22,
+      "prompt_tokens": 5228,
+      "completion_tokens": 1161,
+      "total_tokens": 6389,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.41987335681915283
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4204961657524109
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.44277000427246094
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4476984739303589
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4481391906738281
+        }
+      ]
+    },
+    "kb": {
+      "answer": "### Investment Case Comparison: BDO Unibank vs. a Regional ASEAN Bank\n\n#### **1. BDO Unibank Investment Case**\nBDO Unibank is the largest bank in the Philippines, with a strong market position, robust financial performance, and strategic initiatives aimed at growth and sustainability. Key highlights of its investment case include:\n\n- **Financial Performance**:\n  - Net income of **PHP 87.2 billion** in 2025, reflecting **6% YoY growth**.\n  - **Net interest margin (NIM)** of **4.3%**, supported by a diversified loan portfolio.\n  - **Loan growth** of **13% YoY**, driven by consumer loans (+18%) and corporate loans (+11%).\n  - Improved **NPL ratio** of **1.68%**, with a high **NPL coverage ratio** of **133%**.\n\n- **Strategic Initiatives**:\n  - Expansion into underserved rural areas with **106 new branches** in 2025.\n  - Issuance of the **largest corporate bond in Philippine history** (PHP 115 billion ASEAN Sustainability Bond), signaling strong ESG alignment.\n  - Digital transformation initiatives, such as the Kabayan Online Account Opening platform, targeting overseas Filipinos.\n\n- **Risks**:\n  - Potential **NIM compression** due to BSP's monetary easing (policy rate reduced to **4.5%** in 2025).\n  - Exposure to macroeconomic risks, including slower Philippine GDP growth (**4.4% in 2025**) and inflationary pressures.\n\n#### **2. Regional ASEAN Bank Investment Case**\nA regional ASEAN bank (e.g., DBS in Singapore, CIMB in Malaysia, or Bangkok Bank in Thailand) would have a broader geographic footprint and exposure to multiple economies within the ASEAN region. Key considerations for such a bank include:\n\n- **Financial Performance**:\n  - Likely to benefit from **diversified revenue streams** across multiple ASEAN markets, reducing reliance on a single economy.\n  - Exposure to economies with stronger domestic demand (e.g., Indonesia, Vietnam) or more stable macroeconomic environments (e.g., Singapore).\n  - Potentially lower NIMs compared to BDO, as regional banks often operate in more competitive and lower-margin markets.\n\n- **Strategic Initiatives**:\n  - Regional banks often have **cross-border capabilities**, enabling them to capture trade finance and investment flows within ASEAN.\n  - Greater focus on **digital banking** and fintech partnerships to expand market share in underserved segments.\n  - Stronger integration with regional trade and investment trends, such as the ASEAN Economic Community (AEC) and supply chain shifts.\n\n- **Risks**:\n  - Exposure to **geopolitical risks** (e.g., U.S.-China tensions) and **global trade uncertainties**, which could impact export-driven economies in ASEAN.\n  - Vulnerability to **currency volatility**, particularly for banks with significant exposure to emerging ASEAN markets.\n\n---\n\n### **Key Comparison Points**\n| **Metric**                | **BDO Unibank**                                   | **Regional ASEAN Bank**                          |\n|---------------------------|--------------------------------------------------|------------------------------------------------|\n| **Geographic Focus**      | Primarily Philippines                            | Multi-country exposure across ASEAN            |\n| **Loan Growth**           | 13% YoY (2025), driven by consumer and corporate | Likely lower but more diversified geographically |\n| **NIM**                   | 4.3% (2025)                                      | Likely lower (e.g., DBS NIM ~1.75%-2.0%)       |\n| **Asset Quality**         | NPL ratio: 1.68%, NPL coverage: 133%             | Varies by market; generally lower NPL ratios in developed markets |\n| **Capital Adequacy**      | CAR: 14.9%, CET1: 13.8%                          | Comparable or higher in developed markets      |\n| **Digital Initiatives**   | Focused on domestic financial inclusion          | Advanced digital banking platforms across ASEAN |\n| **ESG Alignment**         | Strong focus (e.g., PHP 115 billion sustainability bond) | Varies; larger banks (e.g., DBS) have strong ESG initiatives |\n| **Risks**                 | Philippine macro risks, NIM compression          | Regional macro risks, currency volatility      |\n\n---\n\n### **Additional Data Needed for a Comprehensive Comparison**\nTo make a more informed investment decision, the following additional data would be required:\n\n1. **Regional Bank-Specific Financial Metrics**:\n   - Net income, NIM, loan growth, and NPL ratios for the regional bank.\n   - Capital adequacy ratios (CAR, CET1) and liquidity coverage ratios (LCR).\n\n2. **Macroeconomic Context**:\n   - GDP growth, inflation, and interest rate trends in the regional bank's key markets.\n   - Currency stability and exchange rate trends for the regional bank's operating currencies.\n\n3. **Valuation Metrics**:\n   - Price-to-earnings (P/E) and price-to-book (P/B) ratios for both BDO and the regional bank.\n   - Dividend yields and payout ratios for both banks.\n\n4. **Market Position and Competitive Landscape**:\n   - Market share and competitive positioning of the regional bank in its key markets.\n   - Comparison of customer base, branch network, and digital banking penetration.\n\n5. **ESG and Sustainability Initiatives**:\n   - Specific ESG metrics and targets for the regional bank (e.g., renewable energy financing, carbon footprint reduction).\n   - Comparison of sustainability bond issuances and green financing initiatives.\n\n6. **Risk Profile**:\n   - Exposure to geopolitical risks, trade dependencies, and regulatory changes for the regional bank.\n   - Sensitivity to interest rate changes and currency fluctuations.\n\n7. **Forward Guidance**:\n   - Management's outlook on loan growth, NIMs, and profitability for both banks.\n   - Strategic priorities and CAPEX plans for the regional bank.\n\n---\n\n### **Conclusion**\nBDO Unibank offers a strong investment case for those seeking exposure to the Philippine banking sector, with robust loan growth, high NIMs, and a strong ESG focus. However, a regional ASEAN bank may provide diversification benefits, exposure to multiple growth markets, and potentially lower macroeconomic risks.\n\nThe choice between BDO and a regional ASEAN bank ultimately depends on the investor's risk tolerance, geographic preferences, and sectoral outlook. Additional data on financial metrics, macroeconomic conditions, and valuation multiples would be essential to refine the comparison and make a well-informed investment decision.",
+      "latency_s": 44.85,
+      "prompt_tokens": 14295,
+      "completion_tokens": 1344,
+      "total_tokens": 15639
+    }
+  },
+  {
+    "id": 11,
+    "category": "risk",
+    "question": "What are the top 3 idiosyncratic risks for an investor in Philippine equities vs broader ASEAN EM?",
+    "rag": {
+      "answer": "Based on the provided excerpts, the top three idiosyncratic risks for an investor in Philippine equities compared to broader ASEAN emerging markets (EM) are:\n\n### 1. **Currency Volatility and Depreciation Risk**\n   - The Philippine peso experienced significant depreciation against the US dollar in 2022, reaching multiyear lows during Q3 2022. While there was some recovery in Q4 2022 due to expectations of slower US Federal Reserve rate hikes, the peso remains vulnerable to external monetary policy shifts ([1], Figure 1.39).\n   - Compared to other ASEAN currencies, the peso's performance was weaker, highlighting a higher sensitivity to global financial conditions and US dollar strength.\n\n### 2. **Potential Increase in Nonperforming Loans (NPLs)**\n   - The Philippine banking sector has relatively low reported NPL ratios as of Q1 2023 ([2], Figure 1.27). However, there is a risk of \"hidden\" NPLs emerging due to pandemic-era forbearance measures. AMRO estimates that hidden NPLs could increase reported ratios by up to 5 percentage points for firms and 7.5 percentage points for households ([3], Figure 1.37).\n   - This poses a risk to financial stability and credit growth in the Philippines, especially as the lagged effects of policy rate hikes and slowing economic activity weigh on borrowers' debt servicing capacity.\n\n### 3. **Exposure to External Shocks and Geopolitical Risks**\n   - The Philippines, like other ASEAN economies, is exposed to global geopolitical risks, such as the Ukraine crisis and US-China tensions, which could disrupt trade and investment flows ([4], Box 1.4). However, its reliance on energy imports makes it particularly vulnerable to energy price shocks, which could exacerbate inflation and reduce private consumption ([5], Figure 1.44).\n   - Additionally, the Philippines' net international reserves, while adequate, are not as robust as those of regional peers like Singapore and Thailand, which could limit its ability to buffer against external shocks ([5], Figure 1.41).\n\n### Conclusion:\nFor an investor in Philippine equities, the combination of currency volatility, potential banking sector vulnerabilities, and heightened exposure to external shocks presents a higher risk profile compared to broader ASEAN EMs. These risks necessitate careful monitoring of macroeconomic indicators, central bank actions, and geopolitical developments.",
+      "latency_s": 19.3,
+      "prompt_tokens": 5208,
+      "completion_tokens": 488,
+      "total_tokens": 5696,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4325503706932068
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.44397687911987305
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.476259708404541
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.48742949962615967
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4945763945579529
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The top three idiosyncratic risks for an investor in Philippine equities compared to broader ASEAN emerging markets (EM) are:\n\n### 1. **Climate and Environmental Risks**\n   - **Philippine Context**: The Philippines is highly vulnerable to climate-related disruptions, including typhoons, flooding, and El Niño-induced droughts. These events can significantly disrupt agricultural output, supply chains, and utility services, posing operational risks for companies across sectors. For example, real estate developers like Ayala Land and SM Prime Holdings face risks to construction timelines and property damage, while agricultural and energy sectors are exposed to production and cost volatility.\n   - **Broader ASEAN Context**: While other ASEAN countries also face climate risks, the Philippines' geographic location and reliance on agriculture make it particularly susceptible. For instance, Indonesia and Malaysia are less exposed to typhoons but face deforestation and haze-related risks, which are less acute and more sector-specific.\n\n   **Implication**: Investors in Philippine equities must account for higher operational and financial risks stemming from frequent natural disasters, which can disrupt economic activity and corporate earnings more significantly than in other ASEAN EMs.\n\n---\n\n### 2. **Affordability and Consumer Spending Constraints**\n   - **Philippine Context**: The Philippine economy is heavily reliant on private consumption, which accounts for over 60% of GDP. However, affordability pressures, particularly in the residential real estate and consumer discretionary sectors, remain a key risk. For example, SM Prime Holdings reported an **11% decline in residential revenues** in 2025, reflecting weaker demand due to affordability challenges. Income inequality and a high prevalence of informal employment further constrain consumer spending power, limiting growth in discretionary sectors.\n   - **Broader ASEAN Context**: Other ASEAN economies, such as Indonesia and Vietnam, benefit from larger populations and more diversified income bases, which provide a broader consumer market. Additionally, these countries have stronger domestic manufacturing bases, which support employment and consumption.\n\n   **Implication**: Philippine equities are more exposed to risks from constrained consumer spending, particularly in sectors like real estate, retail, and consumer discretionary, compared to broader ASEAN EMs with more robust and diversified consumer bases.\n\n---\n\n### 3. **Concentration Risk in Key Sectors**\n   - **Philippine Context**: The Philippine equity market is heavily concentrated in a few key sectors, such as real estate, banking, and consumer goods, which dominate the Philippine Stock Exchange (PSE). For instance, conglomerates like Ayala Corporation and SM Investments derive significant revenues from these sectors. This concentration exposes investors to sector-specific risks, such as the impact of rising interest rates on real estate or net interest margin (NIM) compression in banking. For example, SM Prime's **residential reservation sales dropped 22% YoY in 2025**, and BDO Unibank faces potential NIM compression due to the BSP's monetary easing.\n   - **Broader ASEAN Context**: Other ASEAN markets, such as Indonesia and Thailand, offer more diversified sectoral exposure, including commodities, manufacturing, and tourism, which reduce reliance on a few sectors. For example, Indonesia's equity market benefits from its strong natural resource base, while Thailand has a well-developed tourism sector.\n\n   **Implication**: Philippine equities carry higher idiosyncratic risks due to sectoral concentration, making them more vulnerable to sector-specific downturns compared to broader ASEAN EMs with more diversified market structures.\n\n---\n\n### Summary\nInvestors in Philippine equities face heightened idiosyncratic risks from **climate vulnerability**, **consumer affordability constraints**, and **sectoral concentration**, which are less pronounced in broader ASEAN emerging markets. These risks necessitate careful sectoral and company-level selection to mitigate potential downside exposure.",
+      "latency_s": 25.46,
+      "prompt_tokens": 14298,
+      "completion_tokens": 762,
+      "total_tokens": 15060
+    }
+  },
+  {
+    "id": 12,
+    "category": "risk",
+    "question": "How would a 200bps rise in Philippine sovereign yields affect PSE real estate sector valuations?",
+    "rag": {
+      "answer": "The provided excerpts do not contain sufficient information to fully assess the impact of a 200 basis point (bps) rise in Philippine sovereign yields on the Philippine Stock Exchange (PSE) real estate sector valuations. However, I can outline the general mechanisms and implications based on the available data:\n\n1. **Cost of Capital and Discount Rates**:  \n   A 200bps rise in sovereign yields would likely increase the risk-free rate, a key component of the discount rate used in valuing real estate companies. Higher discount rates reduce the present value of future cash flows, leading to lower valuations for real estate companies. This is particularly relevant for capital-intensive sectors like real estate, where valuations are sensitive to changes in discount rates.\n\n2. **Debt Servicing Costs**:  \n   Real estate companies often rely on significant leverage to fund developments. A rise in sovereign yields could lead to higher borrowing costs, particularly for companies with floating-rate debt or those needing to refinance. This could compress margins and reduce profitability, further pressuring valuations.\n\n3. **Demand for Real Estate**:  \n   Higher yields could increase mortgage rates, potentially dampening demand for residential properties. This is especially critical given the excerpt from [3], which notes that residential supply already outpaced demand due to the exit of offshore gaming operators (POGOs) and intensified competition among developers.\n\n4. **Sector-Specific Context**:  \n   - **SM Prime Holdings** ([3]): The company reported Php 48.8 billion in net income and a return on equity of 11% in 2025. However, the real estate market faced challenges, including aggressive incentives to move inventory and competition among office landlords. A rise in yields could exacerbate these challenges by further weakening demand and increasing financing costs.\n   - **Market Imbalance**: The real estate sector is already grappling with elevated inventory levels and cautious investor sentiment ([3]). Higher yields could intensify these issues, as investors may shift to safer, higher-yielding fixed-income assets.\n\n5. **Macroeconomic Backdrop**:  \n   The Philippine economy grew by 4.4% in 2025, a deceleration from prior years ([2], [3]). Slower growth, coupled with higher yields, could weaken overall investor confidence in the real estate sector.\n\n### Conclusion:\nWhile the excerpts provide insights into the challenges faced by the real estate sector, they do not quantify the direct impact of a 200bps rise in sovereign yields on valuations. However, based on the outlined mechanisms, such a rise would likely exert downward pressure on real estate sector valuations due to higher discount rates, increased borrowing costs, and weaker demand. Further data on sector-specific debt levels, sensitivity to interest rates, and valuation models would be required for a precise assessment.",
+      "latency_s": 8.42,
+      "prompt_tokens": 5248,
+      "completion_tokens": 560,
+      "total_tokens": 5808,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.45204001665115356
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.46893996000289917
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4785189628601074
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4806862473487854
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.48464345932006836
+        }
+      ]
+    },
+    "kb": {
+      "answer": "A **200 basis point (bps) rise in Philippine sovereign yields** would likely have a **negative impact on Philippine Stock Exchange (PSE) real estate sector valuations**, primarily through its effect on the **discount rate**, **financing costs**, and **investor sentiment**. Below is a detailed analysis based on the knowledge base:\n\n---\n\n### 1. **Impact on Discount Rates and Valuation Multiples**\n- **Higher Discount Rates**: Real estate companies are highly sensitive to changes in interest rates because their valuations are often derived using discounted cash flow (DCF) models. A 200bps rise in sovereign yields would increase the risk-free rate, which is a key component of the cost of equity (via the Capital Asset Pricing Model, or CAPM). This would lead to higher discount rates, reducing the present value of future cash flows and compressing valuation multiples such as **price-to-earnings (P/E)** and **price-to-book (P/B)** ratios.\n    - For example, companies like **Ayala Land (ALI)** and **SM Prime Holdings (SMPH)**, which rely on long-term cash flows from property sales and leasing, would see their valuations decline as the higher discount rate reduces the attractiveness of their future earnings.\n\n- **Real Estate Investment Trusts (REITs)**: REITs, such as **AREIT**, are particularly vulnerable to rising yields because they are often valued based on their dividend yields relative to risk-free rates. A 200bps rise in sovereign yields would make fixed-income instruments more attractive, leading to a potential **re-rating downward** of REITs to maintain a competitive yield spread.\n\n---\n\n### 2. **Impact on Financing Costs**\n- **Higher Borrowing Costs**: Real estate developers are typically capital-intensive and rely heavily on debt financing for project development. A rise in sovereign yields would likely lead to higher corporate bond yields and borrowing costs, increasing the cost of capital for developers. This would:\n    - Reduce profitability, as interest expenses rise.\n    - Potentially delay or scale down new project launches, as seen with **Ayala Land**, which reduced property launches by 40% YoY in 2025 due to cautious capital allocation.\n    - Pressure companies with high leverage ratios, such as **SM Prime Holdings**, which had a **net debt-to-equity ratio of 46:54** in 2025.\n\n- **Mortgage Affordability**: Higher yields would translate into higher mortgage rates, reducing affordability for residential buyers. This could dampen demand for residential properties, particularly in the mid-market and low-income segments, where affordability is already a concern. For instance:\n    - **SM Prime’s residential revenues declined by 11% YoY in 2025**, reflecting weaker demand amid affordability pressures.\n    - **Ayala Land’s residential reservation sales of ₱125.2 billion in 2025** could face further downward pressure if borrowing costs rise.\n\n---\n\n### 3. **Investor Sentiment and Sector Rotation**\n- **Shift to Fixed Income**: A 200bps rise in sovereign yields would make fixed-income instruments more attractive relative to equities, particularly for income-focused investors. This could lead to a rotation out of real estate stocks, especially REITs, which are often viewed as bond proxies due to their stable dividend payouts.\n    - For example, **AREIT**, which benefits from lower yields due to its income-generating nature, may see reduced investor interest as its dividend yield becomes less competitive compared to government bonds.\n\n- **Risk Premium Adjustment**: Higher sovereign yields could signal increased macroeconomic risks, such as inflationary pressures or fiscal challenges. This could lead to a higher equity risk premium (ERP) for the real estate sector, further weighing on valuations.\n\n---\n\n### 4. **Sector-Specific Implications**\n- **Residential Real Estate**: Developers like **Ayala Land** and **SM Prime** may face reduced demand for residential properties due to higher mortgage rates and affordability challenges. This could lead to slower inventory turnover and weaker revenue growth.\n- **Commercial Real Estate**: Leasing income from malls and offices may remain relatively stable, as these segments are less sensitive to interest rate changes. However, rising yields could still pressure valuations due to higher discount rates.\n    - **SM Prime’s mall revenues**, which grew 7% YoY to ₱85.1 billion in 2025, may remain resilient, but the valuation of its leasing portfolio could decline.\n- **REITs**: As mentioned earlier, REITs like **AREIT** are particularly vulnerable to rising yields, as their valuations are directly tied to dividend yield spreads over risk-free rates.\n\n---\n\n### 5. **Quantitative Illustration**\nTo illustrate the impact, consider a simplified DCF valuation for a real estate company:\n- Assume a current discount rate of 8% and a projected free cash flow (FCF) of ₱10 billion annually in perpetuity.\n- The valuation using a perpetuity formula is: **₱10 billion / 0.08 = ₱125 billion**.\n- If the discount rate rises by 200bps to 10%, the valuation drops to: **₱10 billion / 0.10 = ₱100 billion**, a **20% decline** in valuation.\n\nThis demonstrates the sensitivity of real estate valuations to changes in discount rates.\n\n---\n\n### Conclusion\nA **200bps rise in Philippine sovereign yields** would negatively affect PSE real estate sector valuations through higher discount rates, increased financing costs, and reduced investor demand for equities relative to fixed income. Companies with high leverage, significant exposure to residential sales, or reliance on REIT income streams are particularly vulnerable. Investors should focus on developers with diversified revenue streams, strong balance sheets, and exposure to resilient segments like commercial leasing to mitigate risks.",
+      "latency_s": 26.62,
+      "prompt_tokens": 14294,
+      "completion_tokens": 1179,
+      "total_tokens": 15473
+    }
+  },
+  {
+    "id": 13,
+    "category": "risk",
+    "question": "Identify key ESG-related risks in the PSE companies reviewed and how they would affect a CFA-standard ESG integration process.",
+    "rag": {
+      "answer": "Based on the provided excerpts, the key ESG-related risks for Ayala Corporation and SM Prime Holdings, as reviewed in the PSE reports, are as follows:\n\n---\n\n### **1. Ayala Corporation**\n#### **Key ESG-Related Risks:**\n- **Climate Change Impacts (Transition and Physical Risks):**\n  - Transition risks include regulatory developments, carbon pricing mechanisms, and evolving market dynamics (Source [4]).\n  - Physical risks include acute events (e.g., extreme weather) and chronic shifts (e.g., long-term temperature changes) (Source [4]).\n  - Identified risks include stricter waste management regulations, carbon pricing legislation, and increased climate-related litigation (Source [4]).\n\n- **Portfolio Management Risks:**\n  - ESG-related risks tied to portfolio composition, including exposure to high-emitting sectors and insufficient alignment with growth aspirations (Source [5]).\n  - Failure to integrate ESG considerations into portfolio strategy may result in a conglomerate discount and reduced long-term value creation (Source [5]).\n\n- **Regulatory or Legislative Changes:**\n  - Changes in local or global regulations impacting compliance costs and operational flexibility (Source [5]).\n\n- **Human Capital Management:**\n  - Risks related to workplace health, safety, and well-being, as well as talent retention and development (Source [5]).\n\n- **Cybersecurity and Data Privacy:**\n  - Risks associated with protecting sensitive data and maintaining operational continuity in the face of cyber threats (Source [5]).\n\n#### **Impact on ESG Integration:**\n- **Risk Identification and Prioritization:**\n  - Ayala’s robust risk management framework, including its Climate Risk Assessment (CRA), provides a structured approach to identifying and prioritizing ESG risks (Source [4], [5]).\n  - The integration of ESG risks into the enterprise risk management (ERM) system ensures that material ESG factors are systematically evaluated and addressed.\n\n- **Scenario Analysis and Stress Testing:**\n  - Ayala employs scenario-based analysis to assess the financial and operational impacts of climate-related risks, which aligns with CFA-standard ESG integration practices (Source [4]).\n\n- **Portfolio Alignment:**\n  - The Portfolio and Asset Management (PAM) Unit’s focus on aligning investments with high-growth and ESG-aligned areas supports long-term value creation (Source [5]).\n\n---\n\n### **2. SM Prime Holdings**\n#### **Key ESG-Related Risks:**\n- **Climate Change Impacts (Transition and Physical Risks):**\n  - Transition risks include the inability to meet global decarbonization pathway targets and regulatory changes (Source [3]).\n  - Physical risks include exposure to extreme weather events and chronic climate impacts (Source [3]).\n\n- **GHG Management and Renewable Energy Transition:**\n  - SM Prime has committed to achieving 100% renewable energy by 2035, with interim targets of 67% by 2025-2026 and 85% by 2029-2030 (Source [3]).\n  - Failure to meet these targets could result in reputational damage and increased regulatory scrutiny.\n\n- **Sustainability-Related Risks:**\n  - Risks associated with integrating sustainability considerations into property investment analysis and operational strategies (Source [3]).\n\n#### **Impact on ESG Integration:**\n- **Metrics and Targets:**\n  - SM Prime uses SASB-aligned metrics to monitor sustainability-related risks and opportunities, ensuring transparency and comparability (Source [3]).\n  - The company’s Net Zero commitment and renewable energy targets provide clear benchmarks for ESG performance evaluation.\n\n- **Governance and Oversight:**\n  - Sustainability-related risks are integrated into SM Prime’s overall risk management process, with oversight by the Risk Committee (Source [3]).\n  - This governance structure supports the alignment of ESG risks with broader corporate objectives.\n\n- **Opportunity Management:**\n  - SM Prime’s formalized process for identifying and managing sustainability-related opportunities demonstrates a proactive approach to ESG integration (Source [3]).\n\n---\n\n### **Comparison and Implications for CFA-Standard ESG Integration:**\n- Both Ayala Corporation and SM Prime Holdings demonstrate strong ESG risk management frameworks, which are critical for effective ESG integration.\n- Ayala’s focus on scenario analysis and stress testing aligns with CFA standards for assessing the financial materiality of ESG risks.\n- SM Prime’s use of SASB-aligned metrics and clear renewable energy targets provides a robust foundation for tracking ESG performance.\n- For both companies, the integration of ESG risks into enterprise risk management systems ensures that ESG considerations are embedded in strategic decision-making.\n\nIn summary, the ESG-related risks identified for Ayala Corporation and SM Prime Holdings highlight the importance of robust governance, clear metrics, and proactive risk management in achieving effective ESG integration.",
+      "latency_s": 19.56,
+      "prompt_tokens": 5277,
+      "completion_tokens": 952,
+      "total_tokens": 6229,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.42746245861053467
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4317726492881775
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4518583416938782
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.4705280065536499
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.47413402795791626
+        }
+      ]
+    },
+    "kb": {
+      "answer": "### Key ESG-Related Risks in Reviewed PSE Companies and Implications for ESG Integration\n\nThe reviewed Philippine Stock Exchange (PSE) companies—BDO Unibank, SM Prime Holdings, and Ayala Corporation—face several ESG-related risks that could impact their valuation, risk assessment, and long-term sustainability. Below is a detailed analysis of these risks and their implications for a CFA-standard ESG integration process.\n\n---\n\n### 1. **Environmental Risks**\n#### a. Climate Vulnerability\n- **Key Risk**: The Philippines is highly vulnerable to climate-related disruptions, such as typhoons, flooding, and El Niño-induced droughts. These risks directly affect companies with significant exposure to physical assets, such as SM Prime Holdings (real estate) and Ayala Corporation (real estate and infrastructure).\n- **Impact**:\n  - SM Prime Holdings: Climate-related disruptions could damage malls, residential properties, and other physical assets, leading to higher repair costs and insurance premiums. For example, SM Prime invested ₱8.2 billion in climate-resilient infrastructure in 2025, but the increasing frequency of extreme weather events could strain future CAPEX budgets.\n  - Ayala Corporation: Subsidiaries like Ayala Land and ACEN face risks from extreme weather events disrupting construction timelines and renewable energy generation, particularly for wind and solar projects.\n- **ESG Integration Implication**:\n  - **Valuation**: Analysts would need to adjust valuation models to account for potential asset impairments and increased operating costs due to climate risks.\n  - **Risk Assessment**: Companies with robust climate adaptation strategies, such as SM Prime's renewable energy adoption (>60% of energy use) and Ayala's net-zero GHG emissions target by 2050, may warrant lower risk premiums.\n\n#### b. Transition Risks\n- **Key Risk**: Stricter carbon pricing, regulatory changes, and global ESG standards could increase compliance costs for energy-intensive sectors.\n- **Impact**:\n  - ACEN (Ayala Corporation): While ACEN is a leader in renewable energy, it reported impairments in its Vietnam wind projects, highlighting operational risks in emerging markets. Regulatory changes in these markets could further impact profitability.\n  - SM Prime Holdings: Rising electricity rates and regulatory requirements for energy efficiency could pressure margins in energy-intensive operations like malls and offices.\n- **ESG Integration Implication**:\n  - **Scenario Analysis**: Analysts should incorporate carbon pricing scenarios into financial models to assess potential cost increases.\n  - **Engagement**: Investors may engage with companies to encourage alignment with global ESG standards and adoption of renewable energy solutions.\n\n---\n\n### 2. **Social Risks**\n#### a. Labor Practices and Inclusion\n- **Key Risk**: High levels of informal employment in the Philippines and potential labor disputes could pose reputational and operational risks for companies with large workforces or extensive supply chains.\n- **Impact**:\n  - SM Prime Holdings: As a major employer in retail and real estate, SM Prime could face scrutiny over labor practices, particularly in construction and mall operations.\n  - Ayala Corporation: Subsidiaries like Ayala Land and AC Health must ensure compliance with labor standards, particularly in healthcare and construction sectors.\n- **ESG Integration Implication**:\n  - **Materiality Assessment**: Labor practices should be evaluated as a material ESG factor for companies with significant exposure to labor-intensive sectors.\n  - **Engagement**: Investors may prioritize engagement on workforce diversity, inclusion, and compliance with labor laws.\n\n#### b. Community Impact\n- **Key Risk**: Large-scale real estate and infrastructure projects can lead to displacement of communities and environmental degradation, potentially triggering social backlash.\n- **Impact**:\n  - Ayala Land (Ayala Corporation): With over 9,000 hectares of land bank, Ayala Land faces risks related to land acquisition and community displacement. Mismanagement of these issues could lead to project delays and reputational damage.\n  - SM Prime Holdings: Mall expansions in rural areas could face resistance from local communities if perceived as disruptive to local economies or ecosystems.\n- **ESG Integration Implication**:\n  - **Stakeholder Analysis**: Analysts should assess how companies manage community relations and mitigate social risks in project planning.\n  - **Disclosure**: Companies with transparent reporting on community engagement and impact assessments may warrant higher ESG scores.\n\n---\n\n### 3. **Governance Risks**\n#### a. Regulatory Compliance\n- **Key Risk**: Evolving regulatory frameworks, including stricter ESG disclosure requirements, could increase compliance costs and expose governance weaknesses.\n- **Impact**:\n  - BDO Unibank: As the largest bank in the Philippines, BDO faces scrutiny over its compliance with anti-money laundering (AML) regulations and ESG-related lending practices. Failure to meet regulatory standards could result in fines and reputational damage.\n  - Ayala Corporation: With diverse operations across sectors, Ayala must ensure governance consistency across subsidiaries, particularly in high-risk areas like energy and healthcare.\n- **ESG Integration Implication**:\n  - **Governance Scoring**: Analysts should evaluate board oversight, ESG policy integration, and regulatory compliance as key governance metrics.\n  - **Engagement**: Investors may engage with companies to strengthen governance practices, particularly in ESG reporting and risk management.\n\n#### b. Cybersecurity and Data Privacy\n- **Key Risk**: The rapid adoption of digital platforms increases vulnerability to cyber threats and data breaches.\n- **Impact**:\n  - BDO Unibank: As a leader in digital banking, BDO faces heightened cybersecurity risks. A major breach could erode customer trust and lead to regulatory penalties.\n  - Globe Telecom (Ayala Corporation): With a growing mobile and broadband customer base, Globe faces risks related to data privacy and cybersecurity.\n- **ESG Integration Implication**:\n  - **Risk Premiums**: Analysts may apply higher risk premiums to companies with inadequate cybersecurity measures.\n  - **Engagement**: Investors may push for enhanced cybersecurity frameworks and third-party audits.\n\n---\n\n### ESG Integration Process: CFA Standard\nThe CFA Institute's ESG integration framework emphasizes the incorporation of ESG factors into financial analysis and investment decision-making. The key steps include:\n\n1. **Materiality Assessment**:\n   - Identify material ESG risks for each company and sector. For example, climate risks are material for SM Prime and Ayala, while governance and cybersecurity are critical for BDO.\n\n2. **Valuation Adjustments**:\n   - Adjust valuation models to reflect ESG risks and opportunities. For instance, higher CAPEX for climate-resilient infrastructure could impact SM Prime's free cash flow projections.\n\n3. **Engagement and Stewardship**:\n   - Engage with companies to address ESG risks and improve disclosure. For example, investors may encourage BDO to enhance its ESG lending policies or Ayala to improve transparency on community impact.\n\n4. **Scenario Analysis**:\n   - Incorporate ESG-related scenarios, such as carbon pricing or extreme weather events, into financial forecasts.\n\n5. **ESG Scoring and Benchmarking**:\n   - Assign ESG scores based on company performance relative to peers. For example, Ayala's leadership in sustainability may warrant a higher ESG score compared to less proactive peers.\n\n---\n\n### Conclusion\nThe ESG-related risks identified in PSE companies—climate vulnerability, labor practices, community impact, regulatory compliance, and cybersecurity—are critical considerations for equity investors. By integrating these factors into valuation models, risk assessments, and engagement strategies, investors can align their portfolios with long-term sustainability goals while mitigating downside risks. Companies with robust ESG practices, such as Ayala Corporation and SM Prime Holdings, may offer attractive investment opportunities, while those with significant ESG gaps, such as limited climate resilience or weak governance, may face higher risk premiums.",
+      "latency_s": 26.35,
+      "prompt_tokens": 14298,
+      "completion_tokens": 1571,
+      "total_tokens": 15869
+    }
+  },
+  {
+    "id": 14,
+    "category": "risk",
+    "question": "What currency risk considerations apply to a USD-denominated investor in Philippine equities?",
+    "rag": {
+      "answer": "Currency risk considerations for a USD-denominated investor in Philippine equities are primarily tied to the performance of the Philippine peso (PHP) against the US dollar (USD). Based on the provided excerpts, the following factors are relevant:\n\n1. **Historical Peso Depreciation and Volatility**:\n   - In 2022, the peso depreciated by 10.5% against the USD, reaching an all-time low of 59.2 PHP/USD in late September before rebounding to 56.1 PHP/USD by year-end ([1]). This highlights the peso's susceptibility to external shocks, such as US monetary tightening and global risk aversion.\n   - In 2023, the peso stabilized in the first half but depreciated by 2.8% in the third quarter, reflecting regional currency trends ([3]). This indicates ongoing vulnerability to external factors, including global financial conditions and regional currency movements.\n\n2. **Impact of US Monetary Policy**:\n   - Aggressive US Federal Reserve rate hikes in 2022 (450 basis points) placed depreciation pressure on ASEAN currencies, including the peso ([2]). While the pace of US rate hikes slowed in 2023, further tightening or changes in market expectations could reignite currency volatility.\n\n3. **Philippine External Position**:\n   - The current account deficit narrowed from 4.5% of GDP in 2022 to 2.6% in 2023 ([3]), which could reduce pressure on the peso. However, the deficit still reflects a reliance on external financing, making the peso sensitive to capital flow volatility and global risk sentiment.\n   - Gross international reserves (GIR) rose to USD 104 billion in 2023, providing a buffer against external shocks and currency volatility ([3]).\n\n4. **Inflation and Domestic Factors**:\n   - Inflationary pressures in the Philippines, driven by local supply shocks and wage hikes, could influence monetary policy and currency stability ([3]). A persistently high inflation differential with the US could weaken the peso over time.\n\n5. **Long-Term Structural Risks**:\n   - The peso's performance is also tied to structural factors such as infrastructure development, geopolitical tensions, and economic scarring from the pandemic ([3]). These factors could affect investor confidence and capital flows, influencing currency stability.\n\n### Implications for USD-Denominated Investors:\n- **Currency Depreciation Risk**: A weakening peso reduces the USD value of Philippine equity returns. For instance, the 10.5% peso depreciation in 2022 would have significantly eroded local equity gains when converted to USD.\n- **Hedging Costs**: Investors may consider hedging currency risk, but this adds costs and complexity, potentially reducing net returns.\n- **Opportunities from Peso Appreciation**: Periods of peso appreciation, such as in late 2022 and early 2023 ([1], [3]), can enhance USD-denominated returns. Investors should monitor macroeconomic and policy developments for potential upside.\n\nIn conclusion, USD-denominated investors in Philippine equities face significant currency risk due to the peso's historical volatility, external vulnerabilities, and domestic inflationary pressures. Active monitoring of macroeconomic trends and potential hedging strategies are essential to manage this risk effectively.",
+      "latency_s": 13.8,
+      "prompt_tokens": 5245,
+      "completion_tokens": 653,
+      "total_tokens": 5898,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4462263584136963
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.464866042137146
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4663456082344055
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.48455220460891724
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.49285322427749634
+        }
+      ]
+    },
+    "kb": {
+      "answer": "For a USD-denominated investor in Philippine equities, the following currency risk considerations apply:\n\n### 1. **Exchange Rate Volatility**\n   - The Philippine peso (PHP) averaged **PHP 55.60/USD** in 2025, reflecting relative stability due to easing inflation and improved external balances. However, divergences in monetary policy between the Bangko Sentral ng Pilipinas (BSP) and the U.S. Federal Reserve could introduce volatility.\n   - The BSP has pursued an accommodative monetary policy, cutting the reverse repurchase rate to **4.5%** in 2025, while the U.S. Federal Reserve has maintained a relatively hawkish stance. This divergence could lead to peso depreciation if interest rate differentials widen, potentially reducing USD-denominated returns for foreign investors.\n\n### 2. **Current Account Dynamics**\n   - The Philippine current account deficit narrowed to **-2.2% of GDP** in 2025, supported by **8.1% growth in exports**, particularly semiconductors (+23.4%). While this improvement reduces external vulnerabilities, the deficit still implies a reliance on foreign capital inflows, which could pressure the peso in the event of global risk aversion or reduced investor sentiment toward emerging markets.\n\n### 3. **Capital Flow Sensitivity**\n   - Philippine equities are sensitive to foreign portfolio flows. A weaker peso could deter foreign investors, particularly if the BSP's easing cycle leads to further depreciation. Conversely, a stable peso enhances the attractiveness of Philippine equities by reducing currency risk for USD-based investors.\n\n### 4. **Inflation and Purchasing Power**\n   - Headline inflation in the Philippines moderated to **1.7% in 2025**, the lowest in nine years. This stability supports the peso, but upside risks to inflation (e.g., higher transport charges, electricity rates, or El Niño-related food price increases) could weaken the currency and erode returns for USD investors.\n\n### 5. **Sector-Specific Currency Exposure**\n   - Export-oriented sectors, such as semiconductors and electronics, benefit from a weaker peso as it enhances their global competitiveness. Companies in these sectors may provide a natural hedge for USD investors.\n   - Conversely, sectors reliant on imported inputs (e.g., energy, manufacturing) could face margin pressures from peso depreciation, which may negatively impact equity valuations.\n\n### 6. **Foreign-Denominated Debt**\n   - Companies with significant foreign-denominated debt could face higher debt servicing costs if the peso depreciates. For example, firms like SM Prime Holdings and Ayala Corporation, which have issued foreign currency bonds, may experience increased financial strain, impacting their equity performance.\n\n### 7. **Gross International Reserves**\n   - The Philippines' gross international reserves stood at **USD 104 billion** in 2025, covering **7.8 months of imports**, providing a robust buffer against external shocks. This reduces the risk of sharp currency depreciation, offering some reassurance to USD-denominated investors.\n\n### Summary for USD Investors:\n- **Risks**: Peso depreciation due to monetary policy divergence, current account deficits, or inflationary pressures could reduce USD-denominated returns.\n- **Mitigants**: Stable reserves, narrowing current account deficits, and export growth provide some support for the peso.\n- **Actionable Insight**: USD investors should monitor BSP policy actions, inflation trends, and external balances closely. Hedging strategies, such as currency forwards or ETFs, may be considered to mitigate currency risk. Additionally, focusing on export-driven sectors or companies with minimal foreign-denominated debt could help reduce exposure to adverse currency movements.",
+      "latency_s": 18.53,
+      "prompt_tokens": 14290,
+      "completion_tokens": 729,
+      "total_tokens": 15019
+    }
+  },
+  {
+    "id": 15,
+    "category": "risk",
+    "question": "How does political risk in the Philippines compare to other ASEAN markets for equity investors?",
+    "rag": {
+      "answer": "The provided excerpts do not explicitly discuss political risk in the Philippines or compare it to other ASEAN markets. The data focuses on economic performance, financial markets, inflation, monetary policy, and banking sector metrics, but it does not provide an analysis of political stability or risks across ASEAN countries.\n\nIf political risk is a key consideration for equity investors, additional sources or specific political risk assessments would be required to make a comparative analysis.",
+      "latency_s": 1.75,
+      "prompt_tokens": 5216,
+      "completion_tokens": 83,
+      "total_tokens": 5299,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.45332491397857666
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.45366865396499634
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.46574556827545166
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4771649241447449
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4806503653526306
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The knowledge base does not provide specific information or comparative analysis on political risk in the Philippines relative to other ASEAN markets. While it highlights macroeconomic, sectoral, and company-specific risks, political risk is not explicitly addressed. Therefore, I cannot provide a comparison of political risk across ASEAN markets based on the available data.",
+      "latency_s": 2.63,
+      "prompt_tokens": 14291,
+      "completion_tokens": 63,
+      "total_tokens": 14354
+    }
+  },
+  {
+    "id": 16,
+    "category": "comparative",
+    "question": "Compare the quality of financial disclosures across the three PSE companies reviewed. Which provides the most analyst-friendly reporting?",
+    "rag": {
+      "answer": "Based on the provided excerpts, here is a comparison of the quality of financial disclosures across Ayala Corporation, SM Prime Holdings, and BDO Unibank, focusing on their analyst-friendliness:\n\n---\n\n### **1. Ayala Corporation**\n- **Strengths:**\n  - **Detailed Audit and Non-Audit Fee Breakdown:** Ayala provides a clear breakdown of audit and non-audit fees (e.g., ₱113.20 million for audit fees in 2025 and ₱33.42 million for non-audit services), which is useful for assessing governance and transparency.\n  - **Governance and Risk Management:** The company emphasizes its internal audit practices, adherence to global standards (e.g., Global Internal Audit Standards), and risk management frameworks. This is valuable for analysts evaluating operational risks.\n  - **Sustainability Reporting:** Ayala integrates environmental and social performance metrics (e.g., GHG inventory, customer satisfaction scores) and aligns with GRI Standards and the GHG Protocol, which is helpful for ESG-focused analysis.\n  - **Disclosure Compliance:** Ayala highlights its adherence to timely disclosures with the SEC, PSE, and PDEx, ensuring transparency.\n\n- **Weaknesses:**\n  - **Fragmented Information:** While Ayala provides detailed governance and audit-related disclosures, financial performance data (e.g., revenue, profit) is not included in the excerpt, limiting its utility for financial analysis.\n\n---\n\n### **2. SM Prime Holdings**\n- **Strengths:**\n  - **Comprehensive Corporate Governance Reporting:** SM Prime provides detailed governance practices, including adherence to the ASEAN Corporate Governance Scorecard (ACGS) and SEC guidelines. It also discloses updates to its governance manual and sustainability reporting practices.\n  - **Stakeholder Engagement:** The company ensures transparency through structured investor relations activities, timely disclosures, and accessible information (e.g., corporate governance reports, ASM minutes).\n  - **Digital Accessibility:** SM Prime uses online platforms for shareholder participation (e.g., online voting during the ASM) and ensures timely updates on its website, which is analyst-friendly.\n\n- **Weaknesses:**\n  - **Limited Financial Data:** The excerpt lacks specific financial performance metrics (e.g., revenue, net income), which are critical for analysts. While governance and sustainability disclosures are robust, the absence of financial data reduces its overall utility for financial analysis.\n\n---\n\n### **3. BDO Unibank**\n- **Strengths:**\n  - **Data Privacy and Risk Management:** BDO provides detailed information on its data privacy measures, breach reporting protocols, and oversight by the Risk Management Committee, which is relevant for assessing operational and compliance risks.\n  - **Stakeholder Engagement:** The bank actively engages with institutional investors, analysts, and other stakeholders through roadshows, briefings, and conferences. This structured approach ensures analysts have access to strategic priorities and financial updates.\n  - **Governance Transparency:** BDO discloses its adherence to the SEC Code of Corporate Governance and explains deviations (e.g., retirement age policy, executive remuneration disclosure). This level of transparency is valuable for governance analysis.\n\n- **Weaknesses:**\n  - **Lack of Financial Performance Metrics:** Similar to Ayala and SM Prime, the excerpt does not include specific financial data (e.g., income statement, balance sheet figures), limiting its usefulness for financial modeling.\n\n---\n\n### **Conclusion:**\nAmong the three companies, **Ayala Corporation** provides the most analyst-friendly reporting due to its detailed breakdown of audit and non-audit fees, integration of sustainability metrics, and emphasis on governance and risk management frameworks. However, all three companies lack specific financial performance data in the excerpts provided, which is a critical gap for equity analysts.",
+      "latency_s": 25.76,
+      "prompt_tokens": 5284,
+      "completion_tokens": 753,
+      "total_tokens": 6037,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.48966020345687866
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5057681798934937
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5070574283599854
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5218057036399841
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5240693092346191
+        }
+      ]
+    },
+    "kb": {
+      "answer": "Based on the financial disclosures provided for **BDO Unibank**, **SM Prime Holdings**, and **Ayala Corporation**, Ayala Corporation stands out as the most analyst-friendly in terms of the quality and depth of its financial reporting. Here's a comparative analysis:\n\n---\n\n### **1. Ayala Corporation**\n- **Depth of Reporting**: Ayala Corporation provides comprehensive financial disclosures, including detailed breakdowns of core net income, reported net income, and contributions from its subsidiaries. For example, it explicitly reports a **7% increase in core net income to ₱48.3 billion** and a **46% surge in reported net income to ₱61.4 billion**, while also explaining the drivers behind these figures (e.g., subsidiary performance, deleveraging efforts).\n- **Segmental Analysis**: Ayala offers granular insights into its diversified portfolio, with specific performance metrics for each subsidiary (e.g., Ayala Land, BPI, Globe Telecom, ACEN, and AC Health). For instance, it highlights **Ayala Land's ₱125.2 billion in residential reservation sales** and **BPI's 15% loan portfolio growth**.\n- **Strategic Initiatives**: The company provides clear forward guidance and strategic updates, such as its **₱181 billion CAPEX allocation** and capital recycling efforts (e.g., divestments and reinvestments in high-growth areas like GCash).\n- **Sustainability Reporting**: Ayala integrates ESG metrics into its disclosures, such as its **58% reduction in Scope 1 and Scope 2 emissions** and renewable energy adoption, which are increasingly important for ESG-focused investors.\n- **Analyst-Friendly Metrics**: Key financial ratios like **ROE (13.6%)**, **loan-to-value ratio (11.5%)**, and **net debt-to-equity ratio (0.76x)** are explicitly provided, aiding in valuation and risk assessment.\n\n**Conclusion**: Ayala Corporation's disclosures are highly detailed, well-structured, and provide a holistic view of its financial and operational performance, making it the most analyst-friendly among the three companies.\n\n---\n\n### **2. BDO Unibank**\n- **Depth of Reporting**: BDO provides robust financial metrics, such as **net income of ₱87.2 billion (+6% YoY)**, **net interest margin (4.3%)**, and **gross loans-to-deposit ratio (87.2%)**, which are critical for evaluating banking performance. It also breaks down loan growth by segment (e.g., **credit card receivables +32% YoY**, **auto loans +14% YoY**).\n- **Asset Quality and Capital Adequacy**: The bank reports key risk metrics like **NPL ratio (1.68%)**, **NPL coverage ratio (133%)**, and **CAR (14.9%)**, which are essential for assessing credit risk and financial stability.\n- **Strategic Initiatives**: BDO highlights its **106 new branch openings** and **₱115 billion ASEAN Sustainability Bond issuance**, showcasing its growth and ESG initiatives.\n- **Sustainability Reporting**: While BDO mentions its **Environmental and Social Risk Management System (ESRMS)** and sustainability bond allocations, the level of detail is less comprehensive compared to Ayala's ESG disclosures.\n- **Segmental Analysis**: BDO's disclosures focus primarily on banking metrics, with limited discussion on non-core activities or forward-looking strategies.\n\n**Conclusion**: BDO Unibank provides strong financial disclosures for a banking entity, particularly in terms of asset quality, capital adequacy, and loan growth. However, its reporting is less diversified and lacks the strategic depth and ESG integration seen in Ayala Corporation's disclosures.\n\n---\n\n### **3. SM Prime Holdings**\n- **Depth of Reporting**: SM Prime provides adequate financial metrics, such as **revenues of ₱141.11 billion (+1% YoY)** and **net income of ₱48.85 billion (+7% YoY)**. However, the level of detail is less granular compared to Ayala and BDO.\n- **Segmental Analysis**: While SM Prime breaks down performance by segment (e.g., malls, residential, hotels, and offices), the disclosures are less detailed. For instance, it mentions **mall revenues of ₱85.1 billion (+7% YoY)** and **residential revenues of ₱42.5 billion (-11% YoY)** but provides limited insights into drivers or forward strategies for each segment.\n- **Strategic Initiatives**: SM Prime outlines its **CAPEX of ₱81.9 billion** and plans for mall expansions, but the strategic narrative is less comprehensive compared to Ayala's detailed capital recycling and growth plans.\n- **Sustainability Reporting**: SM Prime highlights its renewable energy usage (>60%) and **solar PV capacity (116 MWp)** but does not provide as much depth or quantitative ESG metrics as Ayala.\n- **Analyst-Friendly Metrics**: Key ratios like **EBITDA margin (61%)** and **net debt-to-equity ratio (46:54)** are provided, but other critical metrics (e.g., ROE, forward guidance) are less emphasized.\n\n**Conclusion**: SM Prime's disclosures are sufficient for understanding its core operations but lack the depth, strategic clarity, and ESG integration seen in Ayala's reporting. The focus is more operational than forward-looking, which may limit its appeal to analysts seeking comprehensive insights.\n\n---\n\n### **Overall Ranking**\n1. **Ayala Corporation**: Most analyst-friendly due to its detailed segmental analysis, strategic clarity, and ESG integration.\n2. **BDO Unibank**: Strong financial disclosures for a banking entity but less diversified and forward-looking than Ayala.\n3. **SM Prime Holdings**: Adequate operational disclosures but lacks the depth and strategic focus of Ayala and BDO.\n\nFor equity analysts, Ayala Corporation provides the most comprehensive and actionable information, making it the preferred choice for detailed financial and strategic analysis.",
+      "latency_s": 20.58,
+      "prompt_tokens": 14297,
+      "completion_tokens": 1239,
+      "total_tokens": 15536
+    }
+  },
+  {
+    "id": 17,
+    "category": "comparative",
+    "question": "Rank the three companies by attractiveness for a long-only EM equity fund. Justify using CFA standards.",
+    "rag": {
+      "answer": "To rank Ayala Corporation, SM Prime Holdings, and BDO Unibank for a long-only Emerging Markets (EM) equity fund, we will evaluate their attractiveness based on financial performance, governance, sustainability, and risk management, as per CFA standards. The analysis is constrained to the provided excerpts.\n\n---\n\n### **1. Ayala Corporation**\n#### **Strengths:**\n- **Risk Management and Governance:** Ayala demonstrates a robust risk management framework, with risk appetite integrated into strategic and operational decision-making ([1]). The Board retains oversight, while the Enterprise Risk Management (ERM) team consolidates risks and ensures alignment with corporate objectives.\n- **Sustainability and ESG Leadership:** Ayala has adopted a double materiality approach, aligning with global ESG standards like IFRS S1 and ESRS ([5]). It has identified six ESG topics as strategic priorities, including climate change impacts and infrastructure resilience.\n- **Diversified Portfolio:** Ayala operates across multiple sectors (real estate, financial services, telecommunications, industrial technologies), reducing reliance on any single industry ([2]).\n- **Strategic Focus:** Business initiatives are evaluated for long-term priorities and financial prudence, balancing growth with risk ([1]).\n\n#### **Weaknesses:**\n- **Limited Financial Data:** The excerpts do not provide detailed financial metrics (e.g., revenue, profitability, or valuation ratios), making it difficult to assess financial performance comprehensively.\n- **Operational Risks:** Ayala's exposure to climate-related risks and geopolitical uncertainties could impact its portfolio ([1], [5]).\n\n---\n\n### **2. SM Prime Holdings**\n#### **Strengths:**\n- **Financial Performance:** SM Prime has a stable **Return on Equity (ROE)** of 11% in 2025, reflecting consistent profitability ([3]). Its **Net Debt-to-Equity ratio** of 46:54 indicates a conservative capital structure, supporting financial stability.\n- **Valuation:** The **Price-to-Earnings (P/E) ratio** of 13.43 in 2025 is attractive compared to historical levels (e.g., 34.03 in 2022), suggesting potential undervaluation ([3]).\n- **Sustainability:** Over 60% of energy is sourced from renewables, and total GHG emissions have significantly decreased from 4.05 million MtCO2e in 2024 to 1.5 million MtCO2e in 2025 ([3]). This aligns with global ESG trends.\n- **Recognition:** SM Prime has received numerous awards for corporate governance, sustainability, and investor relations, reinforcing its reputation as a well-managed company ([3]).\n\n#### **Weaknesses:**\n- **Declining Market Capitalization:** Market capitalization has dropped from Php 950.13 billion in 2023 to Php 655.67 billion in 2025, reflecting potential investor concerns ([3]).\n- **Flat Growth in Employee Metrics:** Employee turnover remains high at 16%, and gender diversity in senior management has declined from 53% in 2024 to 48% in 2025 ([3]).\n\n---\n\n### **3. BDO Unibank**\n#### **Strengths:**\n- **Market Leadership:** BDO is consistently recognized as the **Best Bank in the Philippines** and has won numerous awards for corporate governance, ESG, and financial services ([4]).\n- **Diverse Revenue Streams:** BDO operates across retail, corporate, investment banking, and asset management, providing diversified income sources ([4]).\n- **Sustainability Leadership:** BDO has been awarded for its ESG initiatives, including being named the **Best Bank for ESG in the Philippines** ([4]).\n- **Strong Brand and Trust:** BDO has been a Reader’s Digest Trusted Brand awardee for over a decade, reflecting strong customer loyalty ([4]).\n\n#### **Weaknesses:**\n- **Limited Financial Data:** The excerpts do not provide detailed financial metrics (e.g., ROE, P/E ratio, or debt levels), making it difficult to assess financial attractiveness.\n- **Potential Overexposure to Financial Risks:** As a financial institution, BDO is inherently exposed to macroeconomic risks, including interest rate volatility and credit risks ([4]).\n\n---\n\n### **Ranking and Justification:**\n\n1. **SM Prime Holdings**  \n   SM Prime ranks highest due to its strong financial performance (stable ROE, attractive P/E ratio), sustainability leadership (renewable energy and GHG reductions), and recognition for governance and investor relations. Despite declining market capitalization, its valuation metrics suggest potential upside for long-term investors.\n\n2. **Ayala Corporation**  \n   Ayala's robust risk management framework, diversified portfolio, and ESG leadership make it an attractive investment. However, the lack of detailed financial data limits the ability to assess its financial performance relative to peers.\n\n3. **BDO Unibank**  \n   While BDO is a market leader with strong brand recognition and ESG credentials, the absence of financial metrics and potential overexposure to financial risks make it less attractive compared to SM Prime and Ayala.\n\n---\n\n### **Conclusion:**\nFor a long-only EM equity fund, **SM Prime Holdings** offers the most compelling investment case due to its combination of financial stability, sustainability initiatives, and governance excellence. **Ayala Corporation** is a strong second choice for its diversification and ESG focus, while **BDO Unibank** is better suited for investors seeking exposure to the financial sector with a strong ESG overlay.",
+      "latency_s": 16.48,
+      "prompt_tokens": 5245,
+      "completion_tokens": 1108,
+      "total_tokens": 6353,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.6117448210716248
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.6206863522529602
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.6377471685409546
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.6377491354942322
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.6415532827377319
+        }
+      ]
+    },
+    "kb": {
+      "answer": "Based on the provided knowledge base and applying CFA standards, the three companies—**BDO Unibank**, **SM Prime Holdings**, and **Ayala Corporation**—can be ranked by attractiveness for a long-only emerging markets (EM) equity fund as follows:\n\n---\n\n### **1. Ayala Corporation (Most Attractive)**\n\n#### Justification:\n1. **Diversified Portfolio with Exposure to High-Growth Sectors**:\n   - Ayala Corporation offers exposure to multiple high-growth sectors, including **real estate (Ayala Land)**, **banking (BPI)**, **renewable energy (ACEN)**, and **telecommunications (Globe Telecom)**. This diversification reduces company-specific risks and aligns with the structural growth trends in the Philippine economy, such as digitalization, renewable energy, and financial inclusion.\n   - Subsidiaries like **ACEN** (7 GW renewable energy capacity) and **BPI** (15% loan growth in 2025) are positioned in sectors with long-term growth potential, making Ayala a strong play on sustainability and financial inclusion.\n\n2. **Strong Financial Performance and Capital Discipline**:\n   - Core net income grew **7% YoY to ₱48.3 billion**, with a **13.6% ROE**, reflecting efficient capital utilization and robust profitability.\n   - The **loan-to-value ratio improved to 11.5%**, and the **parent net debt-to-equity ratio declined to 0.76x**, highlighting disciplined capital management and reduced financial leverage.\n\n3. **Attractive Valuation and Dividend Policy**:\n   - Ayala's valuation multiples, including its **price-to-earnings (P/E) ratio**, are supported by consistent earnings growth and a diversified revenue base.\n   - The company increased its semi-annual dividends by **10% in 2025**, making it attractive for income-focused investors.\n\n4. **Sustainability Leadership**:\n   - Ayala's **net-zero GHG emissions target by 2050** and its **58% reduction in Scope 1 and Scope 2 emissions** in 2025 enhance its appeal to ESG-focused investors, a key consideration for EM equity funds.\n\n#### Risks:\n- Slower GDP growth (4.4% in 2025) and affordability pressures in the real estate sector could weigh on Ayala Land's performance.\n- Regulatory risks in energy (e.g., carbon pricing) and telecommunications could impact subsidiaries like ACEN and Globe Telecom.\n\n#### Conclusion:\nAyala Corporation's diversified portfolio, strong financial performance, and alignment with long-term structural trends make it the most attractive option for a long-only EM equity fund. Its exposure to high-growth sectors and sustainability initiatives align with the fund's objectives of capturing growth and mitigating risks.\n\n---\n\n### **2. BDO Unibank (Moderately Attractive)**\n\n#### Justification:\n1. **Market Leadership and Robust Financial Performance**:\n   - BDO Unibank is the **largest bank in the Philippines**, with **₱5.4 trillion in total resources** and a **13% YoY increase in gross customer loans** in 2025.\n   - The bank's **net income grew 6% YoY to ₱87.2 billion**, supported by a **4.3% net interest margin (NIM)** and strong growth in consumer loans (+18% YoY).\n\n2. **Resilience in Asset Quality and Capital Adequacy**:\n   - BDO's **NPL ratio improved to 1.68%**, with a robust **NPL coverage ratio of 133%**, underscoring prudent risk management.\n   - The **capital adequacy ratio (CAR) of 14.9%** and **liquidity coverage ratio (LCR) of 121.2%** highlight its financial stability and ability to weather macroeconomic uncertainties.\n\n3. **Beneficiary of Monetary Easing**:\n   - The BSP's **125-bps rate cuts in 2025** and **RRR reductions** will stimulate credit growth, particularly in consumer and SME segments, benefiting BDO's loan portfolio.\n\n4. **Sustainability and Digital Transformation**:\n   - BDO issued the **largest corporate bond in Philippine history** (₱115 billion ASEAN Sustainability Bond), signaling its commitment to ESG initiatives.\n   - The bank's digital initiatives, such as the **Kabayan Online Account Opening**, enhance financial inclusion and operational efficiency.\n\n#### Risks:\n- **Net Interest Margin (NIM) Compression**: Further rate cuts could compress NIMs, impacting profitability.\n- **Macroeconomic Risks**: Slower GDP growth and reduced government spending could dampen credit demand.\n- **Operational Risks**: Cybersecurity threats and IT vulnerabilities pose risks as BDO expands its digital footprint.\n\n#### Conclusion:\nBDO Unibank's market leadership, strong financial performance, and alignment with monetary easing trends make it an attractive investment for a long-only EM equity fund. However, potential NIM compression and macroeconomic risks temper its attractiveness relative to Ayala Corporation.\n\n---\n\n### **3. SM Prime Holdings (Least Attractive)**\n\n#### Justification:\n1. **Resilient Malls Segment**:\n   - SM Prime's **mall revenues grew 7% YoY to ₱85.1 billion** in 2025, supported by a **96% occupancy rate** and **1.4 billion foot traffic**. This segment benefits from the recovery in domestic consumption and easing inflation.\n\n2. **Challenges in Residential Segment**:\n   - Residential revenues declined **11% YoY to ₱42.5 billion**, with reservation sales dropping **22% YoY**. Affordability pressures and elevated interest rates have dampened demand, posing risks to the company's largest segment by revenue contribution.\n   - New project launches fell **32% YoY**, reflecting cautious capital allocation amid market uncertainties.\n\n3. **Sustainability Initiatives**:\n   - SM Prime's commitment to renewable energy (>60% usage) and its **net-zero emissions target by 2040** align with ESG trends, enhancing its appeal to sustainability-focused investors.\n\n4. **Valuation and Financial Stability**:\n   - While SM Prime maintains a **46:54 net debt-to-equity ratio** and a strong **EBITDA margin of 61%**, its **Php 81.9 billion CAPEX** in 2025 has strained cash reserves, which declined **11.5% YoY**.\n\n#### Risks:\n- **Residential Market Weakness**: Affordability pressures and rising construction costs could weigh on margins and revenue growth.\n- **Office Market Competition**: The office segment's **81% occupancy rate** reflects challenges from hybrid work arrangements and increased supply.\n- **Macroeconomic Risks**: Slower GDP growth and inflationary pressures could dampen consumer spending and retail activity.\n\n#### Conclusion:\nWhile SM Prime's malls segment remains resilient, the weakness in its residential business and challenges in the office market make it less attractive for a long-only EM equity fund compared to Ayala Corporation and BDO Unibank. Its reliance on domestic consumption and exposure to affordability risks limit its upside potential.\n\n---\n\n### **Final Ranking**:\n1. **Ayala Corporation** (Most Attractive): Diversified portfolio, strong financial performance, and alignment with long-term growth trends.\n2. **BDO Unibank** (Moderately Attractive): Market leadership, robust financials, and beneficiary of monetary easing, albeit with NIM compression risks.\n3. **SM Prime Holdings** (Least Attractive): Resilient malls segment but weighed down by residential market challenges and macroeconomic risks.",
+      "latency_s": 25.6,
+      "prompt_tokens": 14295,
+      "completion_tokens": 1558,
+      "total_tokens": 15853
+    }
+  },
+  {
+    "id": 18,
+    "category": "comparative",
+    "question": "How do Philippine macroeconomic fundamentals compare to Vietnam and Indonesia for equity allocation purposes?",
+    "rag": {
+      "answer": "The provided excerpts do not contain sufficient detailed data to fully compare the macroeconomic fundamentals of the Philippines, Vietnam, and Indonesia for equity allocation purposes. However, I can highlight some key points based on the available information:\n\n### **Philippines**\n1. **Credit Growth**: Private sector credit growth in the Philippines has been robust, increasing from 12.8% in 2021 to 14.7% in 2022 ([3]). This indicates strong domestic credit expansion, which could support economic activity and corporate earnings.\n2. **Monetary Policy**: The Philippines has been tightening monetary policy since May 2022, with real interest rates rising ([4]). This could temper inflation but may also slow economic growth in the short term.\n3. **Portfolio Flows**: The Philippines recorded net nonresident purchases in local equity and bond markets in late 2022 ([1]), suggesting improved investor sentiment.\n4. **Currency Performance**: The Philippine peso depreciated significantly against the US dollar in 2022, but regional currencies, including the peso, rebounded in Q4 2022 ([1]).\n\n### **Vietnam**\n1. **GDP Growth**: Vietnam experienced rapid GDP growth of 8% in 2022, driven by manufacturing, exports, and strong FDI inflows ([5]). However, growth is expected to moderate to 6.8% in 2023 due to weakening global demand.\n2. **Fiscal Deficit**: Vietnam's fiscal deficit widened to 4.4% of GDP in 2022, reflecting elevated government spending ([5]).\n3. **Inflation**: Inflation exceeded the State Bank of Vietnam's 4% target in Q4 2022 but was mitigated by state-administered prices and tax cuts ([5]).\n4. **FDI Inflows**: Vietnam continues to attract robust FDI, which supports its manufacturing and export sectors ([5]).\n\n### **Indonesia**\n1. **Portfolio Flows**: Indonesia recorded net nonresident purchases in local equity and bond markets in late 2022, similar to the Philippines ([1]).\n2. **Currency Performance**: The Indonesian rupiah depreciated against the US dollar in 2022 but rebounded in Q4 2022 ([1]).\n3. **Credit Growth**: Indonesia's credit growth has been relatively stable, though specific figures for 2022 are not provided in the excerpts.\n4. **Monetary Policy**: Indonesia has also been tightening monetary policy, which aligns with regional trends ([4]).\n\n### **Preliminary Observations for Equity Allocation**\n- **Growth Potential**: Vietnam's rapid GDP growth and strong FDI inflows make it an attractive market, but the expected moderation in growth and fiscal deficit could pose risks. The Philippines also shows strong credit growth and improving investor sentiment, which could support equities.\n- **Monetary Policy Impact**: Both the Philippines and Indonesia are in a tightening cycle, which may weigh on growth but could stabilize inflation and currencies. Vietnam's inflation management and fiscal spending may provide a more stable environment for equities.\n- **Currency Stability**: All three countries experienced currency depreciation in 2022, but the rebound in Q4 2022 suggests improving sentiment and reduced external pressures.\n\n### **Conclusion**\nWhile Vietnam's growth and FDI inflows stand out, the Philippines' strong credit growth and improving portfolio flows also present opportunities. Indonesia appears stable but lacks the standout growth drivers of Vietnam or the improving sentiment seen in the Philippines. A more detailed analysis of corporate earnings, sectoral performance, and valuation metrics would be required for a definitive equity allocation decision.",
+      "latency_s": 6.25,
+      "prompt_tokens": 4650,
+      "completion_tokens": 738,
+      "total_tokens": 5388,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.41004520654678345
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4236300587654114
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4427986741065979
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4539414644241333
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.45439136028289795
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The knowledge base does not provide specific macroeconomic data or equity allocation insights for Vietnam and Indonesia. It only includes detailed information on the Philippine macroeconomic fundamentals and ASEAN regional trends. Therefore, I cannot provide a direct comparison between the Philippines, Vietnam, and Indonesia for equity allocation purposes.\n\nHowever, the knowledge base does highlight some general ASEAN trends and Philippine-specific fundamentals that could guide equity allocation decisions:\n\n1. **Philippine Macroeconomic Fundamentals**:\n   - **GDP Growth**: The Philippines' GDP growth slowed to **4.4% in 2025**, reflecting weaker government spending, subdued private sector investment, and external headwinds. This is below the ASEAN regional average of **4.5%** in 2025.\n   - **Inflation**: Philippine inflation moderated to **1.7% in 2025**, the lowest in nine years, creating a favorable environment for interest rate-sensitive sectors.\n   - **Monetary Policy**: The Bangko Sentral ng Pilipinas (BSP) adopted an accommodative stance, cutting the policy rate to **4.5%** by the end of 2025, which supports credit growth and domestic demand.\n   - **Current Account**: The current account deficit narrowed to **-2.2% of GDP**, supported by strong semiconductor exports (+23.4% YoY).\n   - **Sectoral Opportunities**: Defensive sectors like utilities and consumer staples may outperform, while export-driven sectors like semiconductors are poised for strong performance.\n\n2. **ASEAN Regional Context**:\n   - **GDP Growth**: ASEAN's GDP growth is projected at **4.5% in 2025**, with domestic demand contributing approximately **60%** to growth. Countries with strong domestic demand, such as the Philippines and Indonesia, are expected to outperform.\n   - **Inflation**: Regional inflation eased to **3.7% in 2025**, supported by stabilizing commodity prices and monetary easing across ASEAN.\n   - **Trade and Investment**: ASEAN economies benefit from recovering goods exports (e.g., semiconductors) and tourism, which are tailwinds for sectors like hospitality and manufacturing.\n\n### Implications for Equity Allocation:\n- The Philippines offers opportunities in interest rate-sensitive sectors (e.g., banking, real estate) due to easing monetary policy, as well as in export-driven industries like semiconductors.\n- For a more comprehensive comparison with Vietnam and Indonesia, additional data on their GDP growth, inflation, monetary policy, and sectoral performance would be required, which is not available in the knowledge base.\n\nIf you need further insights on Philippine equities or ASEAN trends, feel free to ask!",
+      "latency_s": 18.12,
+      "prompt_tokens": 14291,
+      "completion_tokens": 539,
+      "total_tokens": 14830
+    }
+  },
+  {
+    "id": 19,
+    "category": "comparative",
+    "question": "What factor exposures (value, growth, quality, momentum) do PSE large caps typically exhibit versus broader ASEAN indices?",
+    "rag": {
+      "answer": "The provided excerpts do not contain specific information on the factor exposures (value, growth, quality, momentum) of Philippine Stock Exchange (PSE) large-cap stocks compared to broader ASEAN indices. While there is general discussion on economic trends, equity market performance, and macroeconomic conditions in the ASEAN+3 region, no detailed analysis or data is provided on the factor characteristics of PSE large caps or their comparison to broader ASEAN indices.\n\nFor a precise analysis, additional data or research specifically addressing factor exposures in PSE large caps and ASEAN indices would be required.",
+      "latency_s": 4.21,
+      "prompt_tokens": 5201,
+      "completion_tokens": 111,
+      "total_tokens": 5312,
+      "sources": [
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4575269818305969
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.47920966148376465
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.4930785894393921
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.5021036863327026
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.5044339895248413
+        }
+      ]
+    },
+    "kb": {
+      "answer": "The knowledge base does not explicitly provide a detailed factor exposure analysis (value, growth, quality, momentum) for Philippine Stock Exchange (PSE) large caps versus broader ASEAN indices. However, based on the information available, we can infer some general tendencies:\n\n1. **Value**:\n   - PSE large caps, particularly in sectors like banking (e.g., BDO Unibank, BPI) and real estate (e.g., Ayala Land, SM Prime Holdings), often trade at relatively lower valuation multiples compared to their ASEAN peers. This reflects the Philippines' slower GDP growth (4.4% in 2025) and sector-specific challenges, such as affordability pressures in real estate and potential net interest margin compression in banking.\n   - Broader ASEAN indices may exhibit higher valuation multiples due to stronger regional growth drivers (ASEAN GDP growth of 4.5% in 2025) and more diversified sectoral exposures, including technology and manufacturing.\n\n2. **Growth**:\n   - PSE large caps exhibit moderate growth characteristics, driven by domestic consumption (60% of GDP), infrastructure development, and sector-specific expansions. For example:\n     - BDO Unibank's loan growth of 13% YoY in 2025 reflects strong consumer and corporate lending.\n     - Ayala Land's residential reservation sales of ₱125.2 billion in 2025 highlight growth potential in premium real estate.\n   - Broader ASEAN indices may have stronger growth exposure due to higher contributions from export-oriented sectors, such as semiconductors (e.g., 23.4% growth in Philippine semiconductor exports in 2025) and manufacturing, which are less prominent in the PSE.\n\n3. **Quality**:\n   - PSE large caps generally exhibit strong quality characteristics, with robust balance sheets, high capital adequacy ratios, and stable profitability metrics:\n     - BDO Unibank's CAR of 14.9% and ROCE of 14.4% reflect strong financial health.\n     - SM Prime Holdings' EBITDA margin of 61% and Ayala Corporation's ROE of 13.6% underscore operational efficiency.\n   - Broader ASEAN indices may have more variability in quality due to the inclusion of companies from emerging markets with less mature corporate governance or weaker financial metrics.\n\n4. **Momentum**:\n   - Momentum exposure for PSE large caps is likely mixed, as the Philippine equity market has faced headwinds from slower GDP growth and subdued private sector investment. For instance, SM Prime's residential revenues declined by 11% in 2025, reflecting challenges in maintaining growth momentum.\n   - Broader ASEAN indices may exhibit stronger momentum characteristics, particularly in countries like Indonesia and Vietnam, where domestic demand and export recovery are driving equity performance.\n\nIn summary, PSE large caps tend to exhibit **value** and **quality** characteristics, with moderate **growth** exposure but weaker **momentum** compared to broader ASEAN indices. For a more precise factor exposure analysis, additional quantitative data and factor-specific metrics would be required, which are not available in the knowledge base.",
+      "latency_s": 28.67,
+      "prompt_tokens": 14299,
+      "completion_tokens": 625,
+      "total_tokens": 14924
+    }
+  },
+  {
+    "id": 20,
+    "category": "comparative",
+    "question": "If an analyst had only 2 hours to prepare a research note on Philippine equities for an international investor, which documents from this knowledge base would be most valuable and why?",
+    "rag": {
+      "answer": "If an analyst has only 2 hours to prepare a research note on Philippine equities for an international investor, the most valuable documents from this knowledge base would be **Source [1] (PSE annual report on BDO Unibank and the Philippine economic environment)** and **Source [5] (AMRO regional outlook on the Philippines)**. Here's why:\n\n### 1. **Source [1]: PSE Annual Report (2025)**\n   - **Economic Environment Overview**: This document provides a comprehensive analysis of the Philippine macroeconomic environment in 2025, including GDP growth trends, inflation rates, household consumption, government spending, and export performance. These are critical for understanding the broader economic context in which Philippine equities operate.\n     - Key data points include:\n       - GDP growth deceleration to 4.4% in 2025 (from 5.7% in 2024).\n       - Inflation at a nine-year low of 1.7%, undershooting the BSP target range.\n       - Household consumption growth slowing to 3.9% in H2 2025.\n       - Export growth of 8.1%, driven by semiconductor exports (+23.4%).\n   - **Regulatory Environment**: The BSP's monetary policy adjustments (e.g., 125 bps rate cuts in 2025) are crucial for assessing the financial sector's outlook and interest rate-sensitive industries.\n   - **BDO Unibank Financials**: As one of the largest banks in the Philippines, BDO's performance metrics (e.g., return on assets, net interest margin, and capital adequacy ratios) provide insights into the banking sector's health and profitability, which is a key driver of the Philippine equity market.\n\n### 2. **Source [5]: AMRO Regional Outlook (2023)**\n   - **Historical Economic Recovery Context**: This document outlines the Philippine economy's recovery trajectory post-pandemic (2021–2022), providing a baseline for understanding the current economic environment.\n     - Key data points include:\n       - GDP growth of 7.6% in 2022, driven by private investment and household consumption.\n       - Inflation trends and their impact on household spending.\n       - Fiscal improvements, such as an 18% increase in government revenue in 2022.\n   - **Risks and Challenges**: It highlights risks to the Philippine economy, such as high inflation, global economic slowdown, and capital flow volatility, which are critical for assessing downside risks to equities.\n\n### Why These Sources Are Most Valuable:\n   - **Macroeconomic Context**: Both sources provide detailed macroeconomic data and trends, which are essential for evaluating the overall investment climate in the Philippines.\n   - **Sector-Specific Insights**: Source [1] includes granular details on the banking sector (BDO Unibank), while Source [5] discusses broader sectoral recoveries (e.g., services, real estate, manufacturing).\n   - **Investor-Relevant Metrics**: Source [1] includes valuation metrics (e.g., P/E ratio, dividend yield) and financial performance indicators for BDO Unibank, which are directly relevant for equity investors.\n   - **Regulatory and Policy Impacts**: Both sources discuss monetary policy and fiscal developments, which influence equity market performance.\n\n### Excluded Sources:\n- **Source [2]**: While it provides detailed financials for BDO Unibank, much of this information overlaps with Source [1], which already includes key metrics.\n- **Source [3] (SM Prime Holdings)**: Focuses on corporate governance and operational practices, which are less relevant for a high-level equity market overview.\n- **Source [4] (Ayala Corporation)**: Primarily discusses insurance strategies and ESG initiatives, which are not immediately critical for a broad equity market analysis.\n\nBy focusing on **Source [1]** and **Source [5]**, the analyst can efficiently cover both macroeconomic trends and sector-specific insights, providing a well-rounded research note for the international investor.",
+      "latency_s": 13.14,
+      "prompt_tokens": 5284,
+      "completion_tokens": 822,
+      "total_tokens": 6106,
+      "sources": [
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5350132584571838
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5350690484046936
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5417572259902954
+        },
+        {
+          "source": "pse",
+          "doc_type": "annual_report",
+          "distance": 0.5507859587669373
+        },
+        {
+          "source": "amro",
+          "doc_type": "regional_outlook",
+          "distance": 0.5533407926559448
+        }
+      ]
+    },
+    "kb": {
+      "answer": "If an analyst has only 2 hours to prepare a research note on Philippine equities for an international investor, the following documents from this knowledge base would be most valuable:\n\n1. **Philippine & ASEAN Macro Environment (Section 1)**  \n   - **Why**: This section provides a comprehensive overview of the macroeconomic backdrop, including GDP growth, inflation trends, fiscal and monetary policy, and external balances. These are critical for setting the context for Philippine equities and identifying key macro drivers and risks. For example, the Philippine GDP growth slowdown to **4.4% in 2025** and easing inflation to **1.7%** are essential data points to frame the investment environment. Additionally, insights into sectoral implications (e.g., defensive sectors like utilities outperforming in a slow-growth environment) are directly relevant for equity selection.\n\n2. **Monetary Policy & Rate Outlook (Section 2)**  \n   - **Why**: This section details the Bangko Sentral ng Pilipinas' (BSP) monetary policy stance, including the shift to accommodative measures such as rate cuts and reserve requirement reductions. These policies have direct implications for interest rate-sensitive sectors like banking, real estate, and consumer finance. For instance, the reduction of the RRP rate to **4.5%** and its impact on valuation multiples and credit growth would be of high interest to international investors.\n\n3. **Sector-Specific Outlooks (Sections 3, 4, and 5)**  \n   - **Why**: These sections provide granular insights into key sectors like banking, real estate, and conglomerates, which dominate the Philippine equity market. For example:\n     - **Banking Sector Outlook (Section 3)**: Highlights robust loan growth (+13% YoY for BDO), improving asset quality (NPL ratio of **1.68%** for BDO), and risks like NIM compression due to rate cuts.\n     - **Real Estate/Property Sector Outlook (Section 4)**: Discusses the impact of lower interest rates on residential demand and challenges like affordability pressures (e.g., SM Prime’s **11% decline in residential revenues**).\n     - **Conglomerates Sector Outlook (Section 5)**: Offers insights into diversified players like Ayala Corporation and SM Investments, emphasizing their exposure to high-growth sectors like renewable energy and banking.\n\n4. **Company Profiles (Sections 6, 7, and 8)**  \n   - **Why**: These sections provide detailed financial and operational performance data for key Philippine companies like BDO Unibank, SM Prime Holdings, and Ayala Corporation. For instance:\n     - **BDO Unibank (Section 6)**: Highlights its **6% net income growth** and strong capital position (CAR of **14.9%**), making it a core holding in the banking sector.\n     - **SM Prime Holdings (Section 7)**: Demonstrates resilience in its mall segment (**7% revenue growth**) and challenges in residential sales (**22% decline in reservation sales**).\n     - **Ayala Corporation (Section 8)**: Showcases its diversified portfolio and strong earnings growth (**7% core net income growth**) across real estate, banking, and energy.\n\n5. **Key Risk Factors (Section 10)**  \n   - **Why**: This section identifies critical risks, such as inflationary pressures, slower GDP growth, and climate-related vulnerabilities, which are essential for assessing downside risks and preparing a balanced investment thesis. For example, the peso's vulnerability to external shocks and the potential impact of El Niño on agriculture are key considerations for international investors.\n\n### Summary of Priorities:\n- **Start with Sections 1 and 2** to establish the macroeconomic and monetary policy context.\n- **Focus on Sections 3, 4, and 5** for sector-specific insights and opportunities.\n- **Incorporate relevant company profiles (Sections 6, 7, and 8)** to highlight specific investment opportunities.\n- **Conclude with Section 10** to address risks and provide a balanced perspective.\n\nThis approach ensures the research note is concise, data-driven, and aligned with the priorities of international investors seeking exposure to Philippine equities.",
+      "latency_s": 33.86,
+      "prompt_tokens": 14309,
+      "completion_tokens": 857,
+      "total_tokens": 15166
+    }
+  }
+]

@@ -1,0 +1,164 @@
+### Consolidated Fact Set for SM Prime Holdings 2025 Annual Report
+
+---
+
+### **Key Metrics and Financials**
+#### **Consolidated Financial Performance (2025)**
+- **Revenue**: Php 141.11 billion (+1% YoY from Php 140.39 billion in 2024).
+- **Net Income Attributable to Parent**: Php 48.85 billion (+7% YoY from Php 45.63 billion).
+- **EBITDA**: Php 86.39 billion (+5% YoY).
+- **Operating Cash Flow**: Php 74.91 billion.
+- **Return on Equity (ROE)**: 11%.
+- **Net Debt-to-Equity Ratio**: 46:54.
+- **Capital Expenditures (CAPEX)**: Php 81.9 billion.
+- **Interest Expense**: Php 13.08 billion.
+- **Provision for Income Tax**: Php 11.27 billion (+9% YoY).
+- **Dividend per Share**: Php 0.48 (totaling Php 13.9 billion).
+- **Gross Profit Margin (Real Estate)**: 57%.
+- **Costs and Expenses**: Php 69.38 billion (-4% YoY).
+
+#### **Balance Sheet Highlights**
+- **Total Assets**: Php 1.09 trillion (+7% YoY from Php 1.02 trillion in 2024).
+- **Total Debt**: Php 422.75 billion (+8.4% YoY from Php 389.92 billion).
+- **Cash and Cash Equivalents**: Php 27.65 billion (-11.5% YoY from Php 31.25 billion).
+- **Receivables and Contract Assets**: Php 86.19 billion (-6.8% YoY).
+- **Investment Properties**: Php 665.64 billion (+10.7% YoY).
+- **Noncurrent Liabilities**: Php 48.87 billion (+12.7% YoY).
+
+---
+
+### **Segment Performance**
+#### **Malls**
+- **Revenue**: Php 85.1 billion (+7% YoY).
+- **Rental Income**: Php 59.8 billion (+7% YoY).
+- **Long-term Occupancy Rate**: 96%.
+- **Total Foot Traffic**: 1.4 billion.
+- **Gross Floor Area (GFA)**: 9.7 million m² (Philippines), 1.8 million m² (China).
+- **New Malls Opened**: SM City Laoag, SM City La Union.
+- **Forward CAPEX (2026–2030)**: Php 150 billion (~Php 30 billion annually).
+
+#### **Residences**
+- **Revenue**: Php 42.5 billion (-11% YoY).
+- **Total Inventory**: 28,036 units (+5% YoY).
+- **Total Reservation Sales**: Php 48.9 billion (-22% YoY).
+- **CAPEX**: Php 16.9 billion (-27% YoY).
+- **New Launches**: Php 7.8 billion (-32% YoY).
+- **Land Bank**: 4,446 hectares (52% residential, 42% malls, 6% commercial).
+
+#### **Hotels and Convention Centers**
+- **Revenue**: Php 8.5 billion (+9% YoY).
+- **Total Hotel Rooms**: 2,602.
+- **Total Leasable MICE Area**: 42,000 m².
+- **Total Event Visitors**: 8.5 million (+34% YoY).
+- **Total Event Bookings**: 1,632 (+10% YoY).
+- **Upcoming Projects**: SMX Convention Center Seaside Cebu (Q4 2026), SMXCITE (Php 1.7 billion, 2027), Park Inn by Radisson Dasmariñas (Q4 2027).
+
+#### **Offices and Warehouses**
+- **Revenue**: Php 5.4 billion (-2% YoY).
+- **Office Occupancy Rate**: 81% (+1% YoY).
+- **Total Leasable Office Space**: 969,000 m².
+- **Total Leasable Warehouse Space**: 229,000 m².
+- **Warehouse Occupancy**: 90% (temporarily down from 100% due to upgrades).
+
+---
+
+### **Sustainability and ESG Metrics**
+#### **Environmental Metrics**
+- **Energy Sourced from Renewables**: >60% (via Retail Competition and Open Access).
+- **Installed Solar PV Capacity**: 116 MWp across 69 properties.
+- **GHG Emissions**: 1.49 MtCO₂e (Scope 1: 30,552 MtCO₂e, Scope 2: 838,079 MtCO₂e, Scope 3: 627,420 MtCO₂e).
+- **Water Recycled**: 6.69 million m³ (37% recycling rate).
+- **Waste Management**: 238,022 tons generated, 80% diversion rate for non-hazardous waste.
+- **LEED-Certified Buildings**: 8 (e.g., ThreeE-com, FourE-com, Mega Tower).
+- **EV Charging Stations**: 153 stations, 15.6 MW capacity.
+
+#### **Sustainability Goals**
+- **Renewable Energy Targets**:
+  - 67% by 2026.
+  - 85% by 2030.
+  - 100% by 2035.
+- **Net-Zero Emissions**: Target by 2040.
+- **Climate-Resilient Investments**: Php 8.2 billion in 2025 (10% of CAPEX).
+
+---
+
+### **Corporate Governance**
+- **Board Composition**: 8 members (3 Independent Directors, 4 Non-Executive Directors).
+- **Board Diversity**: At least one female Independent Director; 50% expertise in Real Estate, Engineering, Business Administration, or Finance.
+- **Board Meetings**: 8 meetings in 2025, 100% attendance.
+- **Governance Updates**: Manual on Corporate Governance updated on November 10, 2025.
+
+---
+
+### **Forward Guidance**
+#### **Malls**
+- Expand to over 100 malls nationwide by 2030.
+- 5 flagship malls and 12–15 lifestyle malls planned.
+- Php 30 billion annual CAPEX for new builds and redevelopments (2026–2030).
+
+#### **Residences**
+- Focus on premium primary residential projects and underserved markets.
+- Launch of Signature Series in 2026.
+- SM Leisure Resort Residences progressing with Trealva and Pico Terraces.
+
+#### **Hotels and MICE**
+- SMX Convention Center Seaside Cebu to open in Q4 2026.
+- SMXCITE to double SMX Manila’s capacity by 2027.
+
+#### **Offices and Warehouses**
+- New office projects (e.g., SixE-com Towers, NV Tower) to add 300,000 m² GLA.
+- Warehouse occupancy expected to return to full capacity post-upgrades.
+
+---
+
+### **Risks and Challenges**
+#### **Macroeconomic Risks**
+- Slowing GDP growth (4.4% in 2025, 14-year low).
+- Elevated interest rates and inflationary pressures.
+- Geopolitical tensions impacting oil prices (>USD 120/barrel).
+
+#### **Sector-Specific Risks**
+- Residential market imbalance due to affordability pressures.
+- Rising costs and competition in the office and residential markets.
+- Climate-related risks requiring resilient infrastructure.
+
+#### **Operational Risks**
+- Tenant energy consumption (Scope 3 emissions).
+- Supply chain disruptions from extreme weather events.
+
+#### **Financial Risks**
+- Rising interest expenses and potential regulatory changes.
+- Incremental costs for compliance and ESG reporting.
+
+---
+
+### **Achievements and Recognitions**
+- **Awards**:
+  - FTSE4Good Index constituent for the 9th year.
+  - Five Golden Arrow Award for corporate governance.
+  - Recognized as one of the Philippines’ Best Employer Brands.
+  - Certified as a Great Place to Work with 83% employee satisfaction.
+- **Leadership Recognition**: Hans T. Sy named Management Person of the Year 2025.
+
+---
+
+### **Human Capital**
+- **Total Employees**: 14,191 (+3.5% YoY).
+- **Training Hours**: 540,071 hours (+16% YoY), averaging 38 hours per employee.
+- **Parental Leave**: 498 employees availed, 85% returned to work.
+- **Occupational Health and Safety**: Zero fatalities and lost-time injuries in 2025.
+
+---
+
+### **Economic and Industry Context**
+- **Philippine GDP Growth (2025)**: 4.4%.
+- **Tourism**:
+  - Foreign Visitors: 5.94 million (below DOT target of 8.4 million).
+  - Tourism Revenue: Php 694 billion.
+- **Property Sector**:
+  - Residential and office supply outpaced demand.
+  - Offshore gaming operators (POGOs) declared unlawful in 2025.
+
+---
+
+This consolidated fact set provides a comprehensive overview of SM Prime Holdings' performance, governance, sustainability initiatives, and strategic direction for 2025.

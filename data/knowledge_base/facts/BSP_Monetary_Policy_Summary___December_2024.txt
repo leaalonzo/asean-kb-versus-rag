@@ -1,0 +1,41 @@
+### Monetary Policy Decisions
+- The Bangko Sentral ng Pilipinas (BSP) reduced the target reverse repurchase rate by 25 basis points to **5.75%** on **19 December 2024**.
+- Interest rates on the overnight deposit and lending facilities were reduced to **5.25%** and **6.25%**, respectively.
+
+### Inflation
+- Baseline inflation forecasts:
+  - **3.3%** for **2025**.
+  - **3.5%** for **2026**.
+- Inflation expected to remain within the target range, settling at the midpoint until the first half of **2025** due to rice tariff reductions and negative base effects.
+- Core inflation slightly increased in **November 2024** but remains low.
+- Upside risks to inflation for **2025-2026**:
+  - Higher transport charges.
+  - Upward adjustments in electricity rates.
+  - Higher domestic food prices.
+- Downside risk: Potential spillover of reduced tariffs on imported rice to domestic rice prices.
+- If risks materialize, average inflation could settle at:
+  - **3.4%** in **2025**.
+  - **3.7%** in **2026**.
+
+### Economic Growth
+- GDP growth for **2024** expected to settle slightly below the government’s target due to lower-than-expected Q3 2024 performance.
+- GDP growth projected to modestly improve and settle close to the low end of government targets for **2025** and **2026**.
+- Factors supporting economic activity:
+  - Decline in global oil prices.
+  - Easing of BSP’s monetary policy.
+  - Reduction in the reserve requirement ratio (RRR).
+- Domestic demand remains firm but subdued:
+  - Investments supported by private construction activities.
+  - Household spending improved amid easing inflation.
+  - Weather-related disruptions tempered economic activity.
+
+### Forward Guidance
+- BSP sees scope for measured monetary policy easing due to:
+  - Within-target inflation.
+  - Manageable underlying price pressures.
+  - Well-anchored inflation expectations.
+- Further policy rate cuts expected to reinforce prior easing measures, supporting market interest rates, lending activity, and aggregate demand.
+- BSP to maintain a measured approach to ensure price stability conducive to sustainable economic growth and employment.
+
+### Risks
+- Upside risks to inflation warrant close monitoring, particularly transport charges, electricity rates, and food prices.

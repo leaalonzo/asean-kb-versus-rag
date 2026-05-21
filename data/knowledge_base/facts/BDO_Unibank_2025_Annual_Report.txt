@@ -1,0 +1,188 @@
+### Consolidated Fact Set: BDO Unibank 2025 Annual Report
+
+---
+
+### **Financial Performance (2025)**
+
+#### **Income Statement**
+- **Net Income**: PHP 87.2 billion, up 6% YoY.
+- **Net Interest Income**: PHP 203.1 billion, up 9% YoY.
+- **Non-Interest Income**: PHP 84.6 billion, up 9% YoY.
+- **Interest Income**: PHP 566.5 billion.
+- **Interest Expense**: PHP 191.5 billion.
+- **Net Operating Income After Impairment Losses**: PHP 360.9 billion.
+- **Impairment Losses (Net of Recoveries)**: PHP 14.1 billion.
+- **Other Operating Expenses**: PHP 156.8 billion.
+- **Profit Before Tax**: PHP 204.1 billion.
+- **Net Profit**: PHP 87.97 billion.
+  - **Attributable to Parent Shareholders**: PHP 78.47 billion.
+  - **Attributable to Non-Controlling Interests**: PHP 9.50 billion.
+
+#### **Key Ratios**
+- **Return on Common Equity (ROCE)**: 14.4%.
+- **Net Interest Margin (NIM)**: 4.3%.
+- **Cost-to-Income Ratio**: 57.4%, up from 55.5% in 2024.
+- **Earnings Per Share (Basic)**: PHP 16.82.
+- **Earnings Per Share (Diluted)**: PHP 16.22.
+- **Dividend Payout Ratio**: 27.9%.
+- **Dividend Yield**: 3.0%.
+
+#### **Shareholder Returns**
+- **Dividends Paid**: PHP 22.9 billion (PHP 4.30 per share).
+
+---
+
+### **Balance Sheet (2025)**
+
+#### **Assets**
+- **Total Resources**: PHP 5.4 trillion, up 11% YoY.
+- **Cash and Other Cash Items**: PHP 119.4 billion.
+- **Due from Bangko Sentral ng Pilipinas**: PHP 209.8 billion.
+- **Due from Other Banks (Net)**: PHP 111.4 billion.
+- **Trading and Investment Securities (Net)**: PHP 984.7 billion.
+- **Loans and Other Receivables (Net)**: PHP 3.7 trillion, up 13% YoY.
+- **Premises, Furniture, Fixtures, and Equipment (Net)**: PHP 62.5 billion.
+- **Investment Properties (Net)**: PHP 42.8 billion.
+- **Equity Investments (Net)**: PHP 5.3 billion.
+- **Other Resources (Net)**: PHP 64.4 billion.
+
+#### **Liabilities**
+- **Total Liabilities**: PHP 4.8 trillion, up 11% YoY.
+- **Deposit Liabilities**: PHP 4.2 trillion, up 10% YoY.
+- **Bills Payable**: PHP 351.8 billion.
+- **Other Liabilities**: PHP 144.2 billion.
+
+#### **Equity**
+- **Total Equity**: PHP 644.1 billion, up 12% YoY.
+  - **Equity Attributable to Shareholders of the Parent Bank**: PHP 641.1 billion.
+  - **Non-controlling Interests**: PHP 3.1 billion.
+- **Book Value Per Share**: PHP 119.03, up 11% YoY.
+
+#### **Capital and Liquidity**
+- **Capital Adequacy Ratio (CAR)**: 14.9%.
+- **CET1 Ratio**: 13.8%.
+- **Liquidity Coverage Ratio**: 121.2%.
+- **Net Stable Funding Ratio**: 118.2%.
+
+---
+
+### **Lending and Deposits**
+
+#### **Lending**
+- **Gross Customer Loans**: PHP 3.7 trillion, up 13% YoY.
+- **Corporate Loans**: 11% growth.
+- **Middle Market Loans**: 14% growth.
+- **Consumer Loans**: 18% growth.
+  - **Credit Card Receivables**: 32% growth.
+  - **Auto Loans**: 14% growth.
+  - **Home Loans**: 10% growth.
+- **BDO Network Bank Loans**: 20% growth.
+
+#### **Deposits**
+- **Total Deposits**: PHP 4.2 trillion, up 10% YoY.
+- **Gross Customer Loans-to-Deposit Ratio**: 87.2%.
+
+---
+
+### **Asset Quality**
+- **NPL Ratio**: 1.68%, improved from 1.83% in 2024.
+- **NPL Coverage**: 133%.
+
+---
+
+### **Operational Highlights**
+
+#### **Network Expansion**
+- **New Branches**: 106, primarily in rural areas.
+- **Total Branches**: 1,996.
+- **Teller Machines**: 7,716, up 10% YoY.
+
+#### **Treasury and Capital Markets**
+- **ASEAN Sustainability Bond Issuance**: PHP 115 billion in July 2025, the largest corporate bond issuance in the Philippines.
+- **US$500 Million Fixed Rate Senior Notes**: Issued in December 2025.
+
+#### **Wealth Management**
+- **Assets Under Management (AUM)**: 14% growth.
+- **Market Share in AUM**: 28%.
+
+#### **Insurance**
+- **Life Insurance New Business APE**: 13% growth.
+- **Life Insurance Renewal Premium**: 12% growth.
+- **Non-Life Insurance Commissions**: 6% growth.
+
+#### **Payments and Information Services**
+- **Remittance Market Share**: 53%.
+- **Digital Initiatives**: Expanded Kabayan Online Account Opening to 40 countries.
+
+---
+
+### **Sustainability and ESG Initiatives**
+
+#### **Sustainability Bonds**
+- **Fifth Issuance**: PHP 115 billion in July 2025.
+- **Total Proceeds**: PHP 52.7 billion allocated to renewable energy and energy-efficient infrastructure.
+
+#### **Environmental and Social Risk Management System (ESRMS)**
+- Implemented across the BDO Group to assess and manage environmental and social risks.
+
+#### **Recognition**
+- **Best Bank for ESG Philippines**: Euromoney, The Asset.
+- **Best Sustainability Team in Asia**: The Asset.
+
+---
+
+### **Sector Trends and Economic Context**
+
+#### **Philippine Economy (2025)**
+- **GDP Growth**: 4.4%, down from 5.7% in 2024.
+  - H1 2025 GDP Growth: 5.4%.
+  - H2 2025 GDP Growth: 3.4%.
+- **Headline Inflation**: 1.7%, a nine-year low.
+  - Food Inflation: 1.0%.
+  - Energy Inflation: 2.2%.
+- **Exports Growth**: 8.1%.
+  - Semiconductor Exports: 23.4% growth.
+
+#### **Regulatory Developments**
+- **BSP Policy Rate Cuts**: Cumulative 125 bps reduction in 2025, bringing the RRP rate to 4.5%.
+- **Reserve Requirement Ratio (RRR) Reductions** (Effective March 2025):
+  - Universal/Commercial Banks: -200 bps.
+  - Digital Banks: -150 bps.
+  - Thrift Banks: -100 bps.
+- **Capital Markets Efficiency Promotion Act (CMEPA)**: Effective July 2025, streamlining tax frameworks for capital market transactions.
+
+---
+
+### **Corporate Governance**
+
+#### **Board Committees**
+- **Executive Committee**: Oversaw loans, credit facilities, and branch expansions.
+- **Corporate Governance and Sustainability Committee**: Allocated PHP 52.7 billion from sustainability bonds.
+- **Risk Management Committee**: Monitored liquidity, credit, and operational risks.
+- **Information Technology Steering Committee**: Directed digital transformation and cybersecurity initiatives.
+
+---
+
+### **Awards and Recognition (2025)**
+- **Best Bank in the Philippines**: FinanceAsia, The Asset.
+- **Best Private Bank in the Philippines**: Euromoney.
+- **Best Investment Bank in the Philippines**: Global Finance.
+- **Best Bank for ESG in the Philippines**: The Asset.
+
+---
+
+### **Risks and Challenges**
+- **Economic Risks**: Slower GDP growth, reduced government spending, global trade uncertainties.
+- **Regulatory Risks**: Compliance with evolving BSP and SEC regulations.
+- **Operational Risks**: Cybersecurity and IT vulnerabilities.
+- **Market Risks**: Capital market volatility and subdued IPO activity.
+
+---
+
+### **Forward Guidance (2026)**
+- **Philippine GDP Growth Target**: 5.0%-6.0%.
+- **Inflation**: Expected to remain within BSP's 2.0%-4.0% target.
+- **Strategic Focus**:
+  - Expand market coverage.
+  - Build operational scale and efficiency.
+  - Maintain a strong, well-capitalized balance sheet.

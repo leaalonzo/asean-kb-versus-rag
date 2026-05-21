@@ -1,0 +1,146 @@
+### Consolidated Fact Set: AMRO Regional Economic Outlook 2024
+
+---
+
+## **Key Metrics and Economic Indicators**
+
+### **ASEAN+3 Regional Data**
+- **GDP Growth**:
+  - 2023: 4.3% (up from 3.2% in 2022).
+  - 2024 (forecast): 4.5%.
+  - 2025 (forecast): 4.2%.
+  - Average growth (2024–2030): 4.4% (down from 5.3% in 2010–2020).
+  - ASEAN+3 expected to contribute ~45% of global growth from 2024–2030.
+- **Inflation**:
+  - 2023: 6.3%.
+  - 2024 (forecast): 4.3%.
+  - 2025 (forecast): 3.7%.
+  - Headline inflation moderated in 2023, with core inflation diverging (rising in Plus-3 economies, moderating in ASEAN economies).
+- **Labor Market**:
+  - Unemployment rates fell below pre-pandemic levels in most economies.
+  - Labor force participation rates (LFPRs) exceeded pre-pandemic levels, except in Hong Kong and Vietnam.
+  - Nominal wages increased in 2023.
+- **Trade**:
+  - Goods exports contracted in 2023, except for Cambodia.
+  - Services exports, particularly travel services, remained resilient, with tourist arrivals reaching ~70% of pre-pandemic levels by late 2023.
+  - Global semiconductor sales declined by 20% YoY in May 2023 but are forecast to grow by 13.1% in 2024.
+- **Financial Conditions**:
+  - Financial conditions eased in 2023 due to slower global monetary tightening.
+  - Nonperforming loan (NPL) ratios fell in most economies, except Hong Kong, Cambodia, and Vietnam.
+  - Capital adequacy ratios remained well above regulatory minima.
+
+---
+
+### **Philippines-Specific Data**
+- **GDP Growth**:
+  - 2022: 7.6%.
+  - 2023 (estimate): 5.6%.
+  - 2024 (forecast): 6.3%.
+  - 2025 (forecast): 6.5%.
+- **Inflation**:
+  - 2022: 5.8%.
+  - 2023 (estimate): 6.0%.
+  - 2024 (forecast): 3.6%.
+  - 2025 (forecast): 2.9%.
+  - Inflation peaked at 8.7% in January 2023, declining to 3.9% by December 2023.
+- **Fiscal Metrics**:
+  - Fiscal deficit (% of GDP): 
+    - 2022: -7.3%.
+    - 2023 (estimate): -6.2%.
+    - 2024 (forecast): -5.1%.
+    - 2025 (forecast): -3.8%.
+  - Government debt: 60.2% of GDP (2023, down from 60.9% in 2022).
+- **External Sector**:
+  - Current account deficit (% of GDP):
+    - 2022: -4.5%.
+    - 2023 (estimate): -2.6%.
+    - 2024 (forecast): -2.2%.
+    - 2025 (forecast): -1.8%.
+  - Gross international reserves (GIR): USD 104 billion (2023), covering 7.8 months of imports.
+  - Peso exchange rate: PHP 55.60/USD (average for 2023).
+- **Banking and Financial Sector**:
+  - Loan growth: 7.9% YoY in December 2023.
+  - Policy interest rate (December 2023): 6.50%.
+  - Broad money (M4) growth: 7.3% in 2023.
+- **Labor Market**:
+  - Unemployment rate: 3.1% in December 2023 (all-time low).
+  - LFPR for workers aged 65+ is high, with many engaged in informal work (e.g., agriculture).
+
+---
+
+## **Sector and Policy Trends**
+
+### **Regional Sectoral Trends**
+- **Domestic Demand**:
+  - Main driver of ASEAN+3 growth in 2023.
+  - Private consumption contributed ~60% of growth; investment contributed ~25%.
+- **Tourism**:
+  - Intraregional tourism recovery strong; ASEAN-origin tourists exceeded pre-pandemic shares.
+  - China's outbound tourism recovery slower (~25% of pre-pandemic levels).
+  - Philippines' tourism sector likely to benefit from regional recovery.
+- **Investment**:
+  - Gross fixed capital formation grew modestly in ASEAN-5 economies.
+  - Philippines' investment recovery remains below pre-pandemic trends.
+- **Semiconductors**:
+  - Global sales forecast to grow by 13.1% in 2024, benefiting ASEAN economies like the Philippines.
+- **Real Estate**:
+  - Property market distress in China weighed on regional investment.
+- **Health Care**:
+  - Out-of-pocket (OOP) payments dominate health financing in the Philippines.
+  - Aging populations driving demand for long-term care across ASEAN+3.
+
+---
+
+### **Philippines-Specific Sectoral Trends**
+- **Private Consumption**:
+  - Rebounded strongly post-mobility restrictions.
+  - Disparities persist, with low-income households facing challenges.
+- **Tourism**:
+  - Recovery supported by regional demand.
+- **Banking**:
+  - Household loans grew by 24.6% in 2023, driven by credit card loans.
+- **Demographics**:
+  - Median age: 24.5 years (2021).
+  - Working-age population projected to grow until 2051.
+  - Old-age dependency ratio: 5.3% (2021), projected to rise to 8.3% by 2050.
+
+---
+
+## **Risks and Forward Guidance**
+
+### **Regional Risks**
+- Commodity price shocks from geopolitical tensions or El Niño.
+- Slower-than-expected growth in China, potentially reducing ASEAN+3 growth by 1.7 percentage points.
+- Potential recession in major advanced economies.
+- Geopolitical tensions and climate-related risks.
+- Aging populations reducing GDP growth by 0.21 percentage points annually (2015–2050).
+
+### **Philippines-Specific Risks**
+- Vulnerability to global commodity price spikes due to reliance on imports.
+- Climate-related disruptions (high disaster risk).
+- External headwinds from slower global growth and geopolitical tensions.
+
+---
+
+## **Policy Recommendations**
+
+### **Regional Recommendations**
+- Fiscal consolidation to rebuild buffers.
+- Monetary policy to anchor inflation expectations.
+- Structural reforms to boost productivity and address demographic challenges.
+- Investment in digitalization and automation to offset labor shortages.
+- Enhanced regional collaboration to optimize resource allocation and improve supply chain resilience.
+
+### **Philippines-Specific Recommendations**
+- Balance fiscal consolidation with growth-supportive measures.
+- Maintain restrictive monetary policy to anchor inflation expectations.
+- Invest in infrastructure and climate resilience.
+- Promote upskilling and reskilling to mitigate automation risks.
+
+---
+
+## **Long-Term Outlook**
+- ASEAN+3 region projected to grow at 4.5% annually this decade, outpacing global growth (3.1%).
+- Philippines expected to maintain a robust growth trajectory, driven by domestic demand and export recovery.
+- Structural challenges include aging populations, climate change, and cybersecurity threats.
+- Opportunities in modern services trade, digitalization, and green energy transition.

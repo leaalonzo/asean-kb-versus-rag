@@ -1,0 +1,52 @@
+### Monetary Policy Decisions
+- The BSP kept the overnight reverse repurchase (RRP) rate at **6.50%** during the meeting on **16 November 2023**.
+- The interest rates on the overnight deposit and lending facilities were maintained at **6.0%** and **7.0%**, respectively.
+
+### Inflation Outlook
+- Baseline inflation forecasts:
+  - **6.0%** for 2023 (upward revision from the August 2023 MPR).
+  - **3.7%** for 2024 (upward revision from the August 2023 MPR).
+  - **3.2%** for 2025 (downward revision due to peso appreciation).
+- Risk-adjusted inflation forecasts:
+  - **4.4%** for 2024 (down from **4.7%** in October 2023).
+  - **3.4%** for 2025 (down from **3.5%** in October 2023).
+- Inflation is expected to temporarily settle within the target range in **Q1 2024** due to negative base effects.
+- Inflation is projected to accelerate above the target range from **April to July 2024** due to El Niño and positive base effects, before returning to the target range in **Q3 2024** and settling near the midpoint in **Q4 2024**.
+- Private sector economists' mean inflation forecasts:
+  - **6.1%** for 2023 (unchanged from October 2023).
+  - **4.0%** for 2024 (down from **4.1%** in October 2023).
+  - **3.5%** for 2025 (unchanged from October 2023).
+
+### Inflation Risks
+- Upside risks include:
+  - Higher transport charges, electricity rates, and oil prices.
+  - Higher-than-expected minimum wage adjustments outside NCR.
+  - Non-extension of Executive Order (EO) No. 10.
+  - Higher domestic food prices and El Niño impacts on food and utility rates.
+- Downside risks include:
+  - Weaker-than-expected global recovery.
+  - Successful implementation of government measures to mitigate El Niño impacts.
+
+### Economic Growth
+- GDP growth projections:
+  - Below the DBCC target of **6-7%** for 2023.
+  - Below the DBCC target of **6.5-8.0%** for 2024 and 2025.
+- Growth forecasts for 2023-2025 have been revised upwards due to faster-than-expected Q3 2023 growth, supported by consumer and government spending and higher Q4 2023 growth nowcast.
+- The economy is projected to operate slightly above potential output in **2023**, with the output gap turning slightly negative in **2024-2025**.
+
+### Monetary Policy Guidance
+- The BSP maintains a tightening bias and is prepared to resume monetary policy tightening if inflation risks escalate or inflation expectations become dislodged.
+- The current policy stance aims to allow the lagged effects of previous rate adjustments to take full effect in **2024**.
+- Credit growth has slowed, with full pass-through of policy rate increases to short-term market rates, though consumer loan rates have yet to fully reflect the adjustments.
+
+### External and Domestic Risks
+- Global risks include:
+  - Rising global crude oil prices due to OPEC+ production cuts and geopolitical tensions in the Middle East.
+  - Subdued global economic conditions affecting external trade.
+- Domestic risks include:
+  - El Niño weather conditions impacting agriculture, food prices, and utility rates.
+  - Approved increases in transportation fares and minimum wages.
+
+### Forward Guidance
+- The BSP will maintain tight monetary policy settings until a sustained downtrend in inflation is evident and inflation expectations are firmly anchored.
+- The BSP remains vigilant and data-dependent, ready to adjust monetary policy as necessary to ensure price stability.
